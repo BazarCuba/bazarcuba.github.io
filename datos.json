@@ -3,6 +3,12 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/09nweaZ1edxYnNqTAOPe",
       "fields": {
+        "esPrincipal": {
+          "booleanValue": true
+        },
+        "nombre": {
+          "stringValue": "Micros SD"
+        },
         "fotos": {
           "arrayValue": {
             "values": [
@@ -15,50 +21,44 @@
             ]
           }
         },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
-        },
-        "estado": {
-          "stringValue": "disponible"
-        },
-        "precio": {
-          "stringValue": ""
-        },
-        "nombre": {
-          "stringValue": "Micros SD"
-        },
         "direccion": {
           "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
         },
         "moneda": {
           "stringValue": "CUP"
         },
-        "lng": {
-          "doubleValue": -75.832244753837585
-        },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
-        },
-        "fecha": {
-          "timestampValue": "2026-04-23T00:37:04.088Z"
-        },
         "tel": {
           "stringValue": "58811896"
+        },
+        "lng": {
+          "doubleValue": -75.832244753837585
         },
         "descripcion": {
           "stringValue": ""
         },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
+        },
         "lat": {
           "doubleValue": 20.033611457971954
         },
-        "esPrincipal": {
-          "booleanValue": true
+        "fecha": {
+          "timestampValue": "2026-04-23T00:37:04.088Z"
+        },
+        "precio": {
+          "stringValue": ""
+        },
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
         },
         "nombreTienda": {
           "stringValue": "DE TODO"
+        },
+        "estado": {
+          "stringValue": "disponible"
         }
       },
       "createTime": "2026-04-23T00:37:24.935180Z",
@@ -67,14 +67,44 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/0HAvaBtR2GPwSUpxN4QM",
       "fields": {
-        "fotos": {
-          "arrayValue": {}
+        "nombre": {
+          "stringValue": "Pizza de chorizo"
+        },
+        "uidVendedor": {
+          "stringValue": "qPdHiY2S09TH5sIWZrTIfbYsRyl2"
+        },
+        "moneda": {
+          "stringValue": "CUP"
         },
         "esVariante": {
           "booleanValue": true
         },
+        "fecha": {
+          "timestampValue": "2026-09-02T21:54:50.269Z"
+        },
+        "productoPadreId": {
+          "stringValue": "GdPoKEYG6faeBGPCbrtl"
+        },
+        "lat": {
+          "doubleValue": 20.038210232675752
+        },
+        "direccion": {
+          "stringValue": "Calle C #109 / 6 y 7, Rpto Agüero"
+        },
+        "lng": {
+          "doubleValue": -75.843998193740859
+        },
+        "tel": {
+          "stringValue": "+53 5 6051541"
+        },
+        "precio": {
+          "stringValue": "570"
+        },
         "correo": {
           "stringValue": "manuel@bazarcuba.app"
+        },
+        "fotos": {
+          "arrayValue": {}
         },
         "descripcion": {
           "stringValue": ""
@@ -82,47 +112,17 @@
         "usaFotosPadre": {
           "booleanValue": true
         },
-        "esPrincipal": {
-          "booleanValue": false
-        },
-        "productoPadreId": {
-          "stringValue": "GdPoKEYG6faeBGPCbrtl"
-        },
-        "tel": {
-          "stringValue": "+53 5 6051541"
-        },
-        "fecha": {
-          "timestampValue": "2026-09-02T21:54:50.269Z"
-        },
-        "lng": {
-          "doubleValue": -75.843998193740859
-        },
-        "direccion": {
-          "stringValue": "Calle C #109 / 6 y 7, Rpto Agüero"
-        },
-        "precio": {
-          "stringValue": "570"
-        },
-        "estado": {
-          "stringValue": "disponible"
-        },
-        "uidVendedor": {
-          "stringValue": "qPdHiY2S09TH5sIWZrTIfbYsRyl2"
-        },
-        "lat": {
-          "doubleValue": 20.038210232675752
-        },
         "provincia": {
           "stringValue": "Santiago de Cuba"
         },
-        "nombre": {
-          "stringValue": "Pizza de chorizo"
-        },
-        "moneda": {
-          "stringValue": "CUP"
-        },
         "nombreTienda": {
           "stringValue": "Dulceria- Panadería D'Roca "
+        },
+        "esPrincipal": {
+          "booleanValue": false
+        },
+        "estado": {
+          "stringValue": "disponible"
         }
       },
       "createTime": "2026-09-02T21:54:50.449666Z",
@@ -131,56 +131,8 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/0fO3jyfb0v5OKlbTSHFc",
       "fields": {
-        "nombreTienda": {
-          "stringValue": "DE TODO"
-        },
-        "esVariante": {
-          "booleanValue": true
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
-        },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
-        },
-        "tel": {
-          "stringValue": "58811896"
-        },
-        "fecha": {
-          "timestampValue": "2026-04-07T19:23:49.073Z"
-        },
         "lat": {
           "doubleValue": 20.033611457971954
-        },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
-        },
-        "esPrincipal": {
-          "booleanValue": false
-        },
-        "productoPadreId": {
-          "stringValue": "OS43o7XlFRBLtNDavLLj"
-        },
-        "moneda": {
-          "stringValue": "CUP"
-        },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
-        },
-        "nombre": {
-          "stringValue": "Tipo C"
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
-        },
-        "precio": {
-          "stringValue": "420"
-        },
-        "estado": {
-          "stringValue": "disponible"
-        },
-        "descripcion": {
-          "stringValue": ""
         },
         "fotos": {
           "arrayValue": {
@@ -191,8 +143,56 @@
             ]
           }
         },
+        "esPrincipal": {
+          "booleanValue": false
+        },
         "usaFotosPadre": {
           "booleanValue": true
+        },
+        "estado": {
+          "stringValue": "disponible"
+        },
+        "descripcion": {
+          "stringValue": ""
+        },
+        "nombreTienda": {
+          "stringValue": "DE TODO"
+        },
+        "productoPadreId": {
+          "stringValue": "OS43o7XlFRBLtNDavLLj"
+        },
+        "esVariante": {
+          "booleanValue": true
+        },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
+        },
+        "precio": {
+          "stringValue": "420"
+        },
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
+        "fecha": {
+          "timestampValue": "2026-04-07T19:23:49.073Z"
+        },
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
+        "nombre": {
+          "stringValue": "Tipo C"
+        },
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
+        },
+        "tel": {
+          "stringValue": "58811896"
+        },
+        "moneda": {
+          "stringValue": "CUP"
+        },
+        "lng": {
+          "doubleValue": -75.832244753837585
         }
       },
       "createTime": "2026-04-07T19:23:49.148062Z",
@@ -204,14 +204,26 @@
         "provincia": {
           "stringValue": "La Habana"
         },
-        "fecha": {
-          "timestampValue": "2026-04-05T21:45:42.126Z"
+        "estado": {
+          "stringValue": "disponible"
+        },
+        "uidVendedor": {
+          "stringValue": "6pQMMYb8LwXdYqEc51yI17JaodO2"
+        },
+        "tel": {
+          "stringValue": "53737197"
+        },
+        "lng": {
+          "doubleValue": -82.36
+        },
+        "precio": {
+          "stringValue": "7 usd "
         },
         "correo": {
           "stringValue": "lianne@bazarcuba.app"
         },
-        "esPrincipal": {
-          "booleanValue": false
+        "fecha": {
+          "timestampValue": "2026-04-05T21:45:42.126Z"
         },
         "descripcion": {
           "stringValue": "Poliéster. Talla S"
@@ -222,6 +234,12 @@
         "direccion": {
           "stringValue": ""
         },
+        "lat": {
+          "doubleValue": 23.11
+        },
+        "moneda": {
+          "stringValue": "USD"
+        },
         "fotos": {
           "arrayValue": {
             "values": [
@@ -231,29 +249,11 @@
             ]
           }
         },
-        "estado": {
-          "stringValue": "disponible"
-        },
-        "precio": {
-          "stringValue": "7 usd "
-        },
-        "lat": {
-          "doubleValue": 23.11
+        "esPrincipal": {
+          "booleanValue": false
         },
         "nombre": {
           "stringValue": "Licra deportiva "
-        },
-        "moneda": {
-          "stringValue": "USD"
-        },
-        "lng": {
-          "doubleValue": -82.36
-        },
-        "tel": {
-          "stringValue": "53737197"
-        },
-        "uidVendedor": {
-          "stringValue": "6pQMMYb8LwXdYqEc51yI17JaodO2"
         }
       },
       "createTime": "2026-04-05T21:45:42.363669Z",
@@ -272,44 +272,47 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/1elG2EqstMh5xHs4qJBA",
       "fields": {
-        "esPrincipal": {
-          "booleanValue": false
-        },
-        "fecha": {
-          "timestampValue": "2026-04-05T21:49:10.489Z"
-        },
-        "descripcion": {
-          "stringValue": "Calzado deportivo. Color Rosa. Talla 38"
-        },
         "correo": {
           "stringValue": "lianne@bazarcuba.app"
-        },
-        "nombreTienda": {
-          "stringValue": "Shop "
-        },
-        "moneda": {
-          "stringValue": "USD"
-        },
-        "tel": {
-          "stringValue": "53737197"
-        },
-        "lng": {
-          "doubleValue": -82.36
-        },
-        "nombre": {
-          "stringValue": "Tenis "
-        },
-        "direccion": {
-          "stringValue": ""
-        },
-        "lat": {
-          "doubleValue": 23.11
         },
         "precio": {
           "stringValue": "17"
         },
+        "descripcion": {
+          "stringValue": "Calzado deportivo. Color Rosa. Talla 38"
+        },
         "estado": {
           "stringValue": "disponible"
+        },
+        "fecha": {
+          "timestampValue": "2026-04-05T21:49:10.489Z"
+        },
+        "provincia": {
+          "stringValue": "La Habana"
+        },
+        "lng": {
+          "doubleValue": -82.36
+        },
+        "esPrincipal": {
+          "booleanValue": false
+        },
+        "tel": {
+          "stringValue": "53737197"
+        },
+        "lat": {
+          "doubleValue": 23.11
+        },
+        "moneda": {
+          "stringValue": "USD"
+        },
+        "uidVendedor": {
+          "stringValue": "6pQMMYb8LwXdYqEc51yI17JaodO2"
+        },
+        "nombre": {
+          "stringValue": "Tenis "
+        },
+        "nombreTienda": {
+          "stringValue": "Shop "
         },
         "fotos": {
           "arrayValue": {
@@ -320,11 +323,8 @@
             ]
           }
         },
-        "provincia": {
-          "stringValue": "La Habana"
-        },
-        "uidVendedor": {
-          "stringValue": "6pQMMYb8LwXdYqEc51yI17JaodO2"
+        "direccion": {
+          "stringValue": ""
         }
       },
       "createTime": "2026-04-05T21:49:11.276642Z",
@@ -333,62 +333,62 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/7h5jHKhAFLzjJYFneCRV",
       "fields": {
-        "lat": {
-          "doubleValue": 20.038210232675752
-        },
-        "fotos": {
-          "arrayValue": {}
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
         },
         "productoPadreId": {
           "stringValue": "GdPoKEYG6faeBGPCbrtl"
         },
-        "lng": {
-          "doubleValue": -75.843998193740859
-        },
         "esPrincipal": {
           "booleanValue": false
         },
-        "tel": {
-          "stringValue": "+53 5 6051541"
-        },
-        "usaFotosPadre": {
-          "booleanValue": true
-        },
-        "esVariante": {
-          "booleanValue": true
+        "fotos": {
+          "arrayValue": {}
         },
         "descripcion": {
           "stringValue": ""
         },
-        "correo": {
-          "stringValue": "manuel@bazarcuba.app"
-        },
         "nombre": {
           "stringValue": "Pizza de Jamón"
         },
-        "nombreTienda": {
-          "stringValue": "Dulceria- Panadería D'Roca "
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
-        },
-        "fecha": {
-          "timestampValue": "2026-09-02T21:54:49.938Z"
+        "tel": {
+          "stringValue": "+53 5 6051541"
         },
         "moneda": {
           "stringValue": "CUP"
         },
+        "nombreTienda": {
+          "stringValue": "Dulceria- Panadería D'Roca "
+        },
+        "lng": {
+          "doubleValue": -75.843998193740859
+        },
+        "lat": {
+          "doubleValue": 20.038210232675752
+        },
+        "esVariante": {
+          "booleanValue": true
+        },
+        "direccion": {
+          "stringValue": "Calle C #109 / 6 y 7, Rpto Agüero"
+        },
+        "fecha": {
+          "timestampValue": "2026-09-02T21:54:49.938Z"
+        },
         "estado": {
           "stringValue": "disponible"
+        },
+        "usaFotosPadre": {
+          "booleanValue": true
         },
         "precio": {
           "stringValue": "550"
         },
+        "correo": {
+          "stringValue": "manuel@bazarcuba.app"
+        },
         "uidVendedor": {
           "stringValue": "qPdHiY2S09TH5sIWZrTIfbYsRyl2"
-        },
-        "direccion": {
-          "stringValue": "Calle C #109 / 6 y 7, Rpto Agüero"
         }
       },
       "createTime": "2026-09-02T21:54:50.013329Z",
@@ -397,32 +397,56 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/8JTOpJvTZ1P3Xs75rbpr",
       "fields": {
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
+        "nombreTienda": {
+          "stringValue": "DE TODO"
         },
-        "fecha": {
-          "timestampValue": "2026-06-27T05:13:35.584Z"
-        },
-        "esPrincipal": {
-          "booleanValue": false
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
         },
         "correo": {
           "stringValue": "norges@bazarcuba.app"
         },
+        "precio": {
+          "stringValue": "4500"
+        },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
+        },
         "esVariante": {
           "booleanValue": true
+        },
+        "estado": {
+          "stringValue": "disponible"
+        },
+        "lat": {
+          "doubleValue": 20.033611457971954
+        },
+        "fecha": {
+          "timestampValue": "2026-06-27T05:13:35.584Z"
+        },
+        "moneda": {
+          "stringValue": "CUP"
+        },
+        "tel": {
+          "stringValue": "58811896"
+        },
+        "nombre": {
+          "stringValue": "Color blanco # 38"
         },
         "usaFotosPadre": {
           "booleanValue": false
         },
-        "productoPadreId": {
-          "stringValue": "r3txhZDQBqqZKNybm3Cd"
-        },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        "lng": {
+          "doubleValue": -75.832244753837585
         },
         "descripcion": {
           "stringValue": ""
+        },
+        "esPrincipal": {
+          "booleanValue": false
+        },
+        "productoPadreId": {
+          "stringValue": "r3txhZDQBqqZKNybm3Cd"
         },
         "fotos": {
           "arrayValue": {
@@ -433,32 +457,8 @@
             ]
           }
         },
-        "precio": {
-          "stringValue": "4500"
-        },
-        "estado": {
-          "stringValue": "disponible"
-        },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
-        },
-        "lat": {
-          "doubleValue": 20.033611457971954
-        },
-        "nombre": {
-          "stringValue": "Color blanco # 38"
-        },
-        "moneda": {
-          "stringValue": "CUP"
-        },
-        "tel": {
-          "stringValue": "58811896"
-        },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
         }
       },
       "createTime": "2026-06-27T05:13:35.762948Z",
@@ -467,35 +467,35 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/AaVHVBiEjgr51fkHL6sN",
       "fields": {
+        "fecha": {
+          "timestampValue": "2026-04-16T17:25:16.146Z"
+        },
+        "esVariante": {
+          "booleanValue": true
+        },
         "estado": {
           "stringValue": "disponible"
         },
-        "precio": {
-          "stringValue": "850"
+        "usaFotosPadre": {
+          "booleanValue": false
         },
         "provincia": {
           "stringValue": "Santiago de Cuba"
         },
-        "lng": {
-          "doubleValue": -75.832244753837585
-        },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
-        },
-        "tel": {
-          "stringValue": "58811896"
-        },
-        "moneda": {
-          "stringValue": "CUP"
-        },
         "uidVendedor": {
           "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
+        },
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
+        "precio": {
+          "stringValue": "850"
         },
         "lat": {
           "doubleValue": 20.033611457971954
         },
-        "nombre": {
-          "stringValue": "C a USB"
+        "tel": {
+          "stringValue": "58811896"
         },
         "fotos": {
           "arrayValue": {
@@ -506,29 +506,29 @@
             ]
           }
         },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
-        },
-        "productoPadreId": {
-          "stringValue": "SZ2y8iTes4eS0mzop2rl"
-        },
-        "usaFotosPadre": {
-          "booleanValue": false
+        "lng": {
+          "doubleValue": -75.832244753837585
         },
         "esPrincipal": {
           "booleanValue": false
         },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
+        "productoPadreId": {
+          "stringValue": "SZ2y8iTes4eS0mzop2rl"
+        },
+        "nombre": {
+          "stringValue": "C a USB"
         },
         "descripcion": {
           "stringValue": ""
         },
-        "esVariante": {
-          "booleanValue": true
+        "nombreTienda": {
+          "stringValue": "DE TODO"
         },
-        "fecha": {
-          "timestampValue": "2026-04-16T17:25:16.146Z"
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
+        "moneda": {
+          "stringValue": "CUP"
         }
       },
       "createTime": "2026-04-16T17:25:16.100765Z",
@@ -537,8 +537,11 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/Byc9fXbIa2bVWRiRekEo",
       "fields": {
-        "nombreTienda": {
-          "stringValue": "DE TODO"
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
+        },
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
         },
         "fotos": {
           "arrayValue": {
@@ -552,14 +555,11 @@
             ]
           }
         },
-        "lat": {
-          "doubleValue": 20.033611457971954
-        },
-        "nombre": {
-          "stringValue": "Bolso de mano"
-        },
         "moneda": {
           "stringValue": "CUP"
+        },
+        "nombreTienda": {
+          "stringValue": "DE TODO"
         },
         "tel": {
           "stringValue": "58811896"
@@ -567,32 +567,32 @@
         "lng": {
           "doubleValue": -75.832244753837585
         },
-        "descripcion": {
-          "stringValue": ""
-        },
-        "esPrincipal": {
-          "booleanValue": true
+        "nombre": {
+          "stringValue": "Bolso de mano"
         },
         "estado": {
           "stringValue": "disponible"
         },
+        "lat": {
+          "doubleValue": 20.033611457971954
+        },
+        "descripcion": {
+          "stringValue": ""
+        },
         "precio": {
           "stringValue": "3500"
         },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
+        "esPrincipal": {
+          "booleanValue": true
         },
         "fecha": {
           "timestampValue": "2026-06-28T02:29:40.640Z"
         },
         "provincia": {
           "stringValue": "Santiago de Cuba"
-        },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
-        },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
         }
       },
       "createTime": "2026-06-28T02:29:41.254027Z",
@@ -601,35 +601,14 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/CdXkBTkYeYCBCafDEn9n",
       "fields": {
-        "productoPadreId": {
-          "stringValue": "OS43o7XlFRBLtNDavLLj"
-        },
-        "fecha": {
-          "timestampValue": "2026-04-07T19:23:51.258Z"
-        },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
-        },
         "correo": {
           "stringValue": "norges@bazarcuba.app"
         },
+        "precio": {
+          "stringValue": "250"
+        },
         "descripcion": {
           "stringValue": ""
-        },
-        "lat": {
-          "doubleValue": 20.033611457971954
-        },
-        "esPrincipal": {
-          "booleanValue": false
-        },
-        "tel": {
-          "stringValue": "58811896"
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
-        },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
         },
         "fotos": {
           "arrayValue": {
@@ -640,29 +619,50 @@
             ]
           }
         },
-        "precio": {
-          "stringValue": "250"
+        "tel": {
+          "stringValue": "58811896"
         },
         "estado": {
           "stringValue": "agotado"
         },
-        "usaFotosPadre": {
-          "booleanValue": false
+        "lng": {
+          "doubleValue": -75.832244753837585
         },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        "productoPadreId": {
+          "stringValue": "OS43o7XlFRBLtNDavLLj"
         },
         "provincia": {
           "stringValue": "Santiago de Cuba"
         },
-        "nombre": {
-          "stringValue": "Tipo B"
+        "esPrincipal": {
+          "booleanValue": false
         },
         "moneda": {
           "stringValue": "CUP"
         },
         "esVariante": {
           "booleanValue": true
+        },
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
+        },
+        "nombre": {
+          "stringValue": "Tipo B"
+        },
+        "lat": {
+          "doubleValue": 20.033611457971954
+        },
+        "usaFotosPadre": {
+          "booleanValue": false
+        },
+        "fecha": {
+          "timestampValue": "2026-04-07T19:23:51.258Z"
+        },
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
+        "nombreTienda": {
+          "stringValue": "DE TODO"
         }
       },
       "createTime": "2026-04-07T19:23:51.381066Z",
@@ -671,6 +671,9 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/CeLjAFEsyRMBu6D1uSGW",
       "fields": {
+        "nombre": {
+          "stringValue": "#1"
+        },
         "fotos": {
           "arrayValue": {
             "values": [
@@ -680,59 +683,56 @@
             ]
           }
         },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
+        "moneda": {
+          "stringValue": "CUP"
         },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
-        },
-        "productoPadreId": {
-          "stringValue": "qG7uls1WYlIkkcagf3rL"
+        "tel": {
+          "stringValue": "58811896"
         },
         "provincia": {
           "stringValue": "Santiago de Cuba"
         },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        "lng": {
+          "doubleValue": -75.832244753837585
+        },
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
         },
         "esVariante": {
           "booleanValue": true
         },
-        "usaFotosPadre": {
+        "esPrincipal": {
           "booleanValue": false
         },
         "nombreTienda": {
           "stringValue": "DE TODO"
         },
-        "descripcion": {
-          "stringValue": ""
-        },
-        "tel": {
-          "stringValue": "58811896"
-        },
         "fecha": {
           "timestampValue": "2026-04-15T02:14:52.822Z"
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
-        },
-        "estado": {
-          "stringValue": "disponible"
-        },
-        "precio": {
-          "stringValue": "850"
         },
         "lat": {
           "doubleValue": 20.033611457971954
         },
-        "nombre": {
-          "stringValue": "#1"
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
         },
-        "esPrincipal": {
+        "precio": {
+          "stringValue": "850"
+        },
+        "descripcion": {
+          "stringValue": ""
+        },
+        "productoPadreId": {
+          "stringValue": "qG7uls1WYlIkkcagf3rL"
+        },
+        "usaFotosPadre": {
           "booleanValue": false
         },
-        "moneda": {
-          "stringValue": "CUP"
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
+        "estado": {
+          "stringValue": "disponible"
         }
       },
       "createTime": "2026-04-15T02:14:54.972193Z",
@@ -744,32 +744,26 @@
         "fecha": {
           "timestampValue": "2026-09-07T21:13:25.105Z"
         },
-        "uidVendedor": {
-          "stringValue": "qPdHiY2S09TH5sIWZrTIfbYsRyl2"
-        },
-        "correo": {
-          "stringValue": "manuel@bazarcuba.app"
-        },
-        "lng": {
-          "doubleValue": -75.843998193740859
-        },
-        "tel": {
-          "stringValue": "+53 5 6051541"
+        "direccion": {
+          "stringValue": "Calle C #109 / 6 y 7, Rpto Agüero"
         },
         "lat": {
           "doubleValue": 20.038210232675752
         },
-        "nombre": {
-          "stringValue": "Cangrejitos "
-        },
-        "descripcion": {
-          "stringValue": ""
+        "uidVendedor": {
+          "stringValue": "qPdHiY2S09TH5sIWZrTIfbYsRyl2"
         },
         "nombreTienda": {
           "stringValue": "Dulceria- Panadería D'Roca "
         },
-        "direccion": {
-          "stringValue": "Calle C #109 / 6 y 7, Rpto Agüero"
+        "nombre": {
+          "stringValue": "Cangrejitos "
+        },
+        "moneda": {
+          "stringValue": "CUP"
+        },
+        "descripcion": {
+          "stringValue": ""
         },
         "fotos": {
           "arrayValue": {
@@ -780,11 +774,17 @@
             ]
           }
         },
-        "moneda": {
-          "stringValue": "CUP"
-        },
         "provincia": {
           "stringValue": "Santiago de Cuba"
+        },
+        "estado": {
+          "stringValue": "disponible"
+        },
+        "lng": {
+          "doubleValue": -75.843998193740859
+        },
+        "tel": {
+          "stringValue": "+53 5 6051541"
         },
         "esPrincipal": {
           "booleanValue": false
@@ -792,8 +792,8 @@
         "precio": {
           "stringValue": "100"
         },
-        "estado": {
-          "stringValue": "disponible"
+        "correo": {
+          "stringValue": "manuel@bazarcuba.app"
         }
       },
       "createTime": "2026-09-07T21:13:27.452727Z",
@@ -802,23 +802,23 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/DwxGsZvLp3pE6edGBgff",
       "fields": {
+        "nombreTienda": {
+          "stringValue": "DE TODO"
+        },
         "moneda": {
           "stringValue": "CUP"
+        },
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
+        },
+        "lat": {
+          "doubleValue": 20.033611457971954
         },
         "provincia": {
           "stringValue": "Santiago de Cuba"
         },
         "nombre": {
           "stringValue": "Adaptador HDMI a VGA"
-        },
-        "estado": {
-          "stringValue": "agotado"
-        },
-        "precio": {
-          "stringValue": "2800"
-        },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
         },
         "fotos": {
           "arrayValue": {
@@ -829,32 +829,32 @@
             ]
           }
         },
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
+        "precio": {
+          "stringValue": "2800"
+        },
         "direccion": {
           "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
-        },
-        "esPrincipal": {
-          "booleanValue": false
-        },
-        "lat": {
-          "doubleValue": 20.033611457971954
-        },
-        "tel": {
-          "stringValue": "58811896"
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
-        },
-        "fecha": {
-          "timestampValue": "2026-07-15T01:23:52.336Z"
-        },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
         },
         "descripcion": {
           "stringValue": ""
         },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
+        "lng": {
+          "doubleValue": -75.832244753837585
+        },
+        "esPrincipal": {
+          "booleanValue": false
+        },
+        "estado": {
+          "stringValue": "agotado"
+        },
+        "fecha": {
+          "timestampValue": "2026-07-15T01:23:52.336Z"
+        },
+        "tel": {
+          "stringValue": "58811896"
         }
       },
       "createTime": "2026-07-15T01:23:53.253027Z",
@@ -863,62 +863,62 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/ErNrm9gvleMlJUW6K5Gl",
       "fields": {
-        "uidVendedor": {
-          "stringValue": "7hHzxWJx2weLrtjEAD9i2EvNOmO2"
-        },
-        "lat": {
-          "doubleValue": 23.11
-        },
-        "correo": {
-          "stringValue": "nuve@bazarcuba.app"
-        },
         "tel": {
           "stringValue": "+5354695388"
-        },
-        "lng": {
-          "doubleValue": -82.36
-        },
-        "esVariante": {
-          "booleanValue": true
-        },
-        "fecha": {
-          "timestampValue": "2026-10-28T02:45:24.066Z"
-        },
-        "direccion": {
-          "stringValue": "Trocha #517 entre Avenida 12 de Agosto y Reloj . "
-        },
-        "usaFotosPadre": {
-          "booleanValue": true
-        },
-        "precio": {
-          "stringValue": "2500"
-        },
-        "estado": {
-          "stringValue": "disponible"
-        },
-        "descripcion": {
-          "stringValue": ""
-        },
-        "productoPadreId": {
-          "stringValue": "mhWScwhmDgrks47PfzqS"
-        },
-        "moneda": {
-          "stringValue": "CUP"
-        },
-        "esPrincipal": {
-          "booleanValue": false
-        },
-        "nombre": {
-          "stringValue": "Sabor Dulce de Leche"
-        },
-        "fotos": {
-          "arrayValue": {}
         },
         "nombreTienda": {
           "stringValue": "Nuvé Dulcería Premium "
         },
+        "lng": {
+          "doubleValue": -82.36
+        },
+        "esPrincipal": {
+          "booleanValue": false
+        },
+        "moneda": {
+          "stringValue": "CUP"
+        },
+        "direccion": {
+          "stringValue": "Trocha #517 entre Avenida 12 de Agosto y Reloj . "
+        },
+        "productoPadreId": {
+          "stringValue": "mhWScwhmDgrks47PfzqS"
+        },
+        "fecha": {
+          "timestampValue": "2026-10-28T02:45:24.066Z"
+        },
+        "nombre": {
+          "stringValue": "Sabor Dulce de Leche"
+        },
+        "descripcion": {
+          "stringValue": ""
+        },
+        "usaFotosPadre": {
+          "booleanValue": true
+        },
+        "estado": {
+          "stringValue": "disponible"
+        },
+        "uidVendedor": {
+          "stringValue": "7hHzxWJx2weLrtjEAD9i2EvNOmO2"
+        },
+        "precio": {
+          "stringValue": "2500"
+        },
+        "correo": {
+          "stringValue": "nuve@bazarcuba.app"
+        },
+        "esVariante": {
+          "booleanValue": true
+        },
         "provincia": {
           "stringValue": "Santiago de Cuba"
+        },
+        "lat": {
+          "doubleValue": 23.11
+        },
+        "fotos": {
+          "arrayValue": {}
         }
       },
       "createTime": "2026-10-28T02:45:24.715181Z",
@@ -927,8 +927,11 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/FNlZWxUqWX7Emtpxm5xe",
       "fields": {
-        "nombreTienda": {
-          "stringValue": "Shop "
+        "descripcion": {
+          "stringValue": "Nuevo"
+        },
+        "lat": {
+          "doubleValue": 23.11
         },
         "fotos": {
           "arrayValue": {
@@ -939,47 +942,44 @@
             ]
           }
         },
-        "uidVendedor": {
-          "stringValue": "6pQMMYb8LwXdYqEc51yI17JaodO2"
-        },
         "estado": {
           "stringValue": "disponible"
-        },
-        "precio": {
-          "stringValue": "25 "
-        },
-        "nombre": {
-          "stringValue": "Jean. Talla S"
-        },
-        "lng": {
-          "doubleValue": -82.36
-        },
-        "tel": {
-          "stringValue": "53737197"
-        },
-        "lat": {
-          "doubleValue": 23.11
-        },
-        "moneda": {
-          "stringValue": "USD"
-        },
-        "correo": {
-          "stringValue": "lianne@bazarcuba.app"
-        },
-        "provincia": {
-          "stringValue": "La Habana"
-        },
-        "descripcion": {
-          "stringValue": "Nuevo"
-        },
-        "fecha": {
-          "timestampValue": "2026-04-05T21:28:53.874Z"
         },
         "direccion": {
           "stringValue": ""
         },
+        "nombreTienda": {
+          "stringValue": "Shop "
+        },
         "esPrincipal": {
           "booleanValue": false
+        },
+        "precio": {
+          "stringValue": "25 "
+        },
+        "correo": {
+          "stringValue": "lianne@bazarcuba.app"
+        },
+        "fecha": {
+          "timestampValue": "2026-04-05T21:28:53.874Z"
+        },
+        "uidVendedor": {
+          "stringValue": "6pQMMYb8LwXdYqEc51yI17JaodO2"
+        },
+        "nombre": {
+          "stringValue": "Jean. Talla S"
+        },
+        "tel": {
+          "stringValue": "53737197"
+        },
+        "provincia": {
+          "stringValue": "La Habana"
+        },
+        "moneda": {
+          "stringValue": "USD"
+        },
+        "lng": {
+          "doubleValue": -82.36
         }
       },
       "createTime": "2026-04-05T21:28:55.061552Z",
@@ -988,35 +988,56 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/GaMzJK5pA27erB8Cu8Z3",
       "fields": {
-        "nombre": {
-          "stringValue": "#2"
-        },
-        "fecha": {
-          "timestampValue": "2026-04-15T02:14:36.808Z"
-        },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
-        },
-        "moneda": {
-          "stringValue": "CUP"
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
-        },
-        "esVariante": {
-          "booleanValue": true
-        },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
-        },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        "productoPadreId": {
+          "stringValue": "qG7uls1WYlIkkcagf3rL"
         },
         "estado": {
           "stringValue": "disponible"
         },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
+        },
+        "usaFotosPadre": {
+          "booleanValue": false
+        },
+        "lng": {
+          "doubleValue": -75.832244753837585
+        },
+        "tel": {
+          "stringValue": "58811896"
+        },
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
         "precio": {
           "stringValue": "850"
+        },
+        "fecha": {
+          "timestampValue": "2026-04-15T02:14:36.808Z"
+        },
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
+        },
+        "esVariante": {
+          "booleanValue": true
+        },
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
+        "lat": {
+          "doubleValue": 20.033611457971954
+        },
+        "esPrincipal": {
+          "booleanValue": false
+        },
+        "nombreTienda": {
+          "stringValue": "DE TODO"
+        },
+        "descripcion": {
+          "stringValue": ""
+        },
+        "moneda": {
+          "stringValue": "CUP"
         },
         "fotos": {
           "arrayValue": {
@@ -1027,29 +1048,8 @@
             ]
           }
         },
-        "tel": {
-          "stringValue": "58811896"
-        },
-        "productoPadreId": {
-          "stringValue": "qG7uls1WYlIkkcagf3rL"
-        },
-        "descripcion": {
-          "stringValue": ""
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
-        },
-        "lat": {
-          "doubleValue": 20.033611457971954
-        },
-        "usaFotosPadre": {
-          "booleanValue": false
-        },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
-        },
-        "esPrincipal": {
-          "booleanValue": false
+        "nombre": {
+          "stringValue": "#2"
         }
       },
       "createTime": "2026-04-15T02:14:38.660572Z",
@@ -1058,20 +1058,8 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/GdPoKEYG6faeBGPCbrtl",
       "fields": {
-        "lat": {
-          "doubleValue": 20.038210232675752
-        },
-        "tel": {
-          "stringValue": "+53 5 6051541"
-        },
-        "lng": {
-          "doubleValue": -75.843998193740859
-        },
-        "nombreTienda": {
-          "stringValue": "Dulceria- Panadería D'Roca "
-        },
-        "correo": {
-          "stringValue": "manuel@bazarcuba.app"
+        "nombre": {
+          "stringValue": "Pizzas "
         },
         "fotos": {
           "arrayValue": {
@@ -1082,35 +1070,47 @@
             ]
           }
         },
-        "uidVendedor": {
-          "stringValue": "qPdHiY2S09TH5sIWZrTIfbYsRyl2"
-        },
         "moneda": {
           "stringValue": "CUP"
-        },
-        "nombre": {
-          "stringValue": "Pizzas "
-        },
-        "esPrincipal": {
-          "booleanValue": true
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
-        },
-        "precio": {
-          "stringValue": "300"
-        },
-        "estado": {
-          "stringValue": "disponible"
         },
         "descripcion": {
           "stringValue": "Sabrosa pizza Cubana 🍕"
         },
-        "direccion": {
-          "stringValue": "Calle C #109 / 6 y 7, Rpto Agüero"
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
+        },
+        "esPrincipal": {
+          "booleanValue": true
+        },
+        "lat": {
+          "doubleValue": 20.038210232675752
         },
         "fecha": {
           "timestampValue": "2026-09-02T21:54:46.408Z"
+        },
+        "tel": {
+          "stringValue": "+53 5 6051541"
+        },
+        "uidVendedor": {
+          "stringValue": "qPdHiY2S09TH5sIWZrTIfbYsRyl2"
+        },
+        "lng": {
+          "doubleValue": -75.843998193740859
+        },
+        "correo": {
+          "stringValue": "manuel@bazarcuba.app"
+        },
+        "precio": {
+          "stringValue": "300"
+        },
+        "nombreTienda": {
+          "stringValue": "Dulceria- Panadería D'Roca "
+        },
+        "estado": {
+          "stringValue": "disponible"
+        },
+        "direccion": {
+          "stringValue": "Calle C #109 / 6 y 7, Rpto Agüero"
         }
       },
       "createTime": "2026-09-02T21:54:48.559055Z",
@@ -1119,11 +1119,53 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/H4VyLbTDwYApX8R43MbN",
       "fields": {
+        "descripcion": {
+          "stringValue": ""
+        },
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
+        "tel": {
+          "stringValue": "58811896"
+        },
+        "fecha": {
+          "timestampValue": "2026-04-23T00:38:27.019Z"
+        },
         "correo": {
           "stringValue": "norges@bazarcuba.app"
         },
+        "precio": {
+          "stringValue": "4100"
+        },
         "nombreTienda": {
           "stringValue": "DE TODO"
+        },
+        "lng": {
+          "doubleValue": -75.832244753837585
+        },
+        "esPrincipal": {
+          "booleanValue": false
+        },
+        "estado": {
+          "stringValue": "agotado"
+        },
+        "productoPadreId": {
+          "stringValue": "09nweaZ1edxYnNqTAOPe"
+        },
+        "esVariante": {
+          "booleanValue": true
+        },
+        "nombre": {
+          "stringValue": "64 GB"
+        },
+        "moneda": {
+          "stringValue": "CUP"
+        },
+        "usaFotosPadre": {
+          "booleanValue": false
+        },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
         },
         "fotos": {
           "arrayValue": {
@@ -1137,50 +1179,8 @@
         "uidVendedor": {
           "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
         },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
-        },
-        "fecha": {
-          "timestampValue": "2026-04-23T00:38:27.019Z"
-        },
-        "esPrincipal": {
-          "booleanValue": false
-        },
-        "precio": {
-          "stringValue": "4100"
-        },
-        "estado": {
-          "stringValue": "agotado"
-        },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
-        },
-        "productoPadreId": {
-          "stringValue": "09nweaZ1edxYnNqTAOPe"
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
-        },
-        "nombre": {
-          "stringValue": "64 GB"
-        },
-        "tel": {
-          "stringValue": "58811896"
-        },
-        "descripcion": {
-          "stringValue": ""
-        },
         "lat": {
           "doubleValue": 20.033611457971954
-        },
-        "usaFotosPadre": {
-          "booleanValue": false
-        },
-        "esVariante": {
-          "booleanValue": true
-        },
-        "moneda": {
-          "stringValue": "CUP"
         }
       },
       "createTime": "2026-04-23T00:38:27.524314Z",
@@ -1189,47 +1189,41 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/IBr10eBarvmUkGD2ue0B",
       "fields": {
-        "fecha": {
-          "timestampValue": "2026-09-02T11:02:48.956Z"
-        },
-        "correo": {
-          "stringValue": "manuel@bazarcuba.app"
-        },
-        "uidVendedor": {
-          "stringValue": "qPdHiY2S09TH5sIWZrTIfbYsRyl2"
-        },
-        "nombreTienda": {
-          "stringValue": "Dulceria- Panadería D'Roca "
-        },
-        "moneda": {
-          "stringValue": "CUP"
-        },
-        "direccion": {
-          "stringValue": "Calle C #109 / 6 y 7, Rpto Agüero"
-        },
-        "nombre": {
-          "stringValue": "Dulce"
-        },
-        "esPrincipal": {
-          "booleanValue": false
-        },
-        "tel": {
-          "stringValue": "+53 5 6051541"
-        },
         "provincia": {
           "stringValue": "Santiago de Cuba"
-        },
-        "lng": {
-          "doubleValue": -75.843998193740859
-        },
-        "precio": {
-          "stringValue": "7500"
         },
         "estado": {
           "stringValue": "disponible"
         },
+        "esPrincipal": {
+          "booleanValue": false
+        },
+        "lat": {
+          "doubleValue": 20.038210232675752
+        },
         "descripcion": {
           "stringValue": "Dulce  para celebrar en casa"
+        },
+        "correo": {
+          "stringValue": "manuel@bazarcuba.app"
+        },
+        "precio": {
+          "stringValue": "7500"
+        },
+        "fecha": {
+          "timestampValue": "2026-09-02T11:02:48.956Z"
+        },
+        "direccion": {
+          "stringValue": "Calle C #109 / 6 y 7, Rpto Agüero"
+        },
+        "lng": {
+          "doubleValue": -75.843998193740859
+        },
+        "moneda": {
+          "stringValue": "CUP"
+        },
+        "tel": {
+          "stringValue": "+53 5 6051541"
         },
         "fotos": {
           "arrayValue": {
@@ -1240,8 +1234,14 @@
             ]
           }
         },
-        "lat": {
-          "doubleValue": 20.038210232675752
+        "nombreTienda": {
+          "stringValue": "Dulceria- Panadería D'Roca "
+        },
+        "nombre": {
+          "stringValue": "Dulce"
+        },
+        "uidVendedor": {
+          "stringValue": "qPdHiY2S09TH5sIWZrTIfbYsRyl2"
         }
       },
       "createTime": "2026-09-02T11:02:52.232266Z",
@@ -1250,8 +1250,20 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/IV7Ozo1NJg6xEvLiQxYT",
       "fields": {
+        "direccion": {
+          "stringValue": ""
+        },
+        "lat": {
+          "doubleValue": 23.11
+        },
         "esPrincipal": {
           "booleanValue": false
+        },
+        "moneda": {
+          "stringValue": "USD"
+        },
+        "descripcion": {
+          "stringValue": "Botas color gris oscuro. Talla 37"
         },
         "fotos": {
           "arrayValue": {
@@ -1262,35 +1274,26 @@
             ]
           }
         },
-        "precio": {
-          "stringValue": "40 "
+        "nombre": {
+          "stringValue": "Botas "
         },
         "estado": {
           "stringValue": "disponible"
         },
-        "nombre": {
-          "stringValue": "Botas "
-        },
-        "descripcion": {
-          "stringValue": "Botas color gris oscuro. Talla 37"
-        },
-        "moneda": {
-          "stringValue": "USD"
-        },
-        "correo": {
-          "stringValue": "lianne@bazarcuba.app"
+        "nombreTienda": {
+          "stringValue": "Shop "
         },
         "provincia": {
           "stringValue": "La Habana"
         },
-        "fecha": {
-          "timestampValue": "2026-04-05T21:42:28.854Z"
+        "correo": {
+          "stringValue": "lianne@bazarcuba.app"
+        },
+        "precio": {
+          "stringValue": "40 "
         },
         "tel": {
           "stringValue": "53737197"
-        },
-        "nombreTienda": {
-          "stringValue": "Shop "
         },
         "uidVendedor": {
           "stringValue": "6pQMMYb8LwXdYqEc51yI17JaodO2"
@@ -1298,11 +1301,8 @@
         "lng": {
           "doubleValue": -82.36
         },
-        "direccion": {
-          "stringValue": ""
-        },
-        "lat": {
-          "doubleValue": 23.11
+        "fecha": {
+          "timestampValue": "2026-04-05T21:42:28.854Z"
         }
       },
       "createTime": "2026-04-05T21:42:29.335065Z",
@@ -1311,50 +1311,29 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/KU2kdFuxl0xNaH1cLNnN",
       "fields": {
-        "lat": {
-          "doubleValue": 20.038210232675752
-        },
-        "usaFotosPadre": {
-          "booleanValue": true
-        },
-        "direccion": {
-          "stringValue": "Calle C #109 / 6 y 7, Rpto Agüero"
-        },
-        "esVariante": {
-          "booleanValue": true
-        },
-        "lng": {
-          "doubleValue": -75.843998193740859
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
         },
         "fotos": {
           "arrayValue": {}
         },
-        "nombreTienda": {
-          "stringValue": "Dulceria- Panadería D'Roca "
+        "esPrincipal": {
+          "booleanValue": false
         },
-        "tel": {
-          "stringValue": "+53 5 6051541"
-        },
-        "correo": {
-          "stringValue": "manuel@bazarcuba.app"
-        },
-        "uidVendedor": {
-          "stringValue": "qPdHiY2S09TH5sIWZrTIfbYsRyl2"
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
+        "esVariante": {
+          "booleanValue": true
         },
         "nombre": {
           "stringValue": "Pizza de doble queso"
         },
-        "esPrincipal": {
-          "booleanValue": false
+        "usaFotosPadre": {
+          "booleanValue": true
+        },
+        "lat": {
+          "doubleValue": 20.038210232675752
         },
         "moneda": {
           "stringValue": "CUP"
-        },
-        "fecha": {
-          "timestampValue": "2026-09-02T21:54:48.817Z"
         },
         "descripcion": {
           "stringValue": ""
@@ -1362,11 +1341,32 @@
         "productoPadreId": {
           "stringValue": "GdPoKEYG6faeBGPCbrtl"
         },
-        "estado": {
-          "stringValue": "disponible"
+        "fecha": {
+          "timestampValue": "2026-09-02T21:54:48.817Z"
         },
         "precio": {
           "stringValue": "490"
+        },
+        "correo": {
+          "stringValue": "manuel@bazarcuba.app"
+        },
+        "direccion": {
+          "stringValue": "Calle C #109 / 6 y 7, Rpto Agüero"
+        },
+        "nombreTienda": {
+          "stringValue": "Dulceria- Panadería D'Roca "
+        },
+        "tel": {
+          "stringValue": "+53 5 6051541"
+        },
+        "lng": {
+          "doubleValue": -75.843998193740859
+        },
+        "uidVendedor": {
+          "stringValue": "qPdHiY2S09TH5sIWZrTIfbYsRyl2"
+        },
+        "estado": {
+          "stringValue": "disponible"
         }
       },
       "createTime": "2026-09-02T21:54:49.676151Z",
@@ -1375,50 +1375,47 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/ONaPiHKRbi0TJYPzGZVl",
       "fields": {
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
-        },
-        "moneda": {
-          "stringValue": "CUP"
-        },
-        "nombre": {
-          "stringValue": "Medias grises"
-        },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
-        },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
-        },
-        "precio": {
-          "stringValue": "350"
-        },
-        "estado": {
-          "stringValue": "disponible"
-        },
         "provincia": {
           "stringValue": "Santiago de Cuba"
         },
         "fecha": {
           "timestampValue": "2026-04-05T18:47:44.201Z"
         },
-        "esPrincipal": {
-          "booleanValue": false
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
         },
-        "tel": {
-          "stringValue": "58811896"
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
-        },
-        "lat": {
-          "doubleValue": 20.033611457971954
+        "precio": {
+          "stringValue": "350"
         },
         "correo": {
           "stringValue": "norges@bazarcuba.app"
         },
+        "lat": {
+          "doubleValue": 20.033611457971954
+        },
+        "estado": {
+          "stringValue": "disponible"
+        },
+        "nombre": {
+          "stringValue": "Medias grises"
+        },
         "descripcion": {
           "stringValue": ""
+        },
+        "moneda": {
+          "stringValue": "CUP"
+        },
+        "lng": {
+          "doubleValue": -75.832244753837585
+        },
+        "nombreTienda": {
+          "stringValue": "DE TODO"
+        },
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
+        "tel": {
+          "stringValue": "58811896"
         },
         "fotos": {
           "arrayValue": {
@@ -1434,6 +1431,9 @@
               }
             ]
           }
+        },
+        "esPrincipal": {
+          "booleanValue": false
         }
       },
       "createTime": "2026-04-05T18:47:46.327157Z",
@@ -1442,6 +1442,12 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/OS43o7XlFRBLtNDavLLj",
       "fields": {
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
+        "estado": {
+          "stringValue": "disponible"
+        },
         "fotos": {
           "arrayValue": {
             "values": [
@@ -1451,32 +1457,8 @@
             ]
           }
         },
-        "nombre": {
-          "stringValue": "OTG"
-        },
-        "descripcion": {
-          "stringValue": ""
-        },
-        "moneda": {
-          "stringValue": "CUP"
-        },
-        "esPrincipal": {
-          "booleanValue": true
-        },
-        "precio": {
-          "stringValue": "N/A"
-        },
-        "estado": {
-          "stringValue": "disponible"
-        },
         "uidVendedor": {
           "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
-        },
-        "fecha": {
-          "timestampValue": "2026-04-07T19:23:46.476Z"
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
         },
         "lat": {
           "doubleValue": 20.033611457971954
@@ -1484,17 +1466,35 @@
         "correo": {
           "stringValue": "norges@bazarcuba.app"
         },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
+        "precio": {
+          "stringValue": "N/A"
+        },
+        "esPrincipal": {
+          "booleanValue": true
         },
         "tel": {
           "stringValue": "58811896"
         },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
+        },
+        "fecha": {
+          "timestampValue": "2026-04-07T19:23:46.476Z"
+        },
         "lng": {
           "doubleValue": -75.832244753837585
         },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        "nombreTienda": {
+          "stringValue": "DE TODO"
+        },
+        "nombre": {
+          "stringValue": "OTG"
+        },
+        "moneda": {
+          "stringValue": "CUP"
+        },
+        "descripcion": {
+          "stringValue": ""
         }
       },
       "createTime": "2026-04-07T19:23:48.679033Z",
@@ -1503,47 +1503,20 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/QQkfUcxzN2EW3IqXUdD3",
       "fields": {
-        "tel": {
-          "stringValue": "58811896"
-        },
-        "descripcion": {
-          "stringValue": ""
-        },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
-        },
-        "lat": {
-          "doubleValue": 20.033611457971954
-        },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
         },
         "provincia": {
           "stringValue": "Santiago de Cuba"
         },
+        "precio": {
+          "stringValue": "4600"
+        },
         "correo": {
           "stringValue": "norges@bazarcuba.app"
         },
-        "esPrincipal": {
-          "booleanValue": false
-        },
-        "fecha": {
-          "timestampValue": "2026-07-15T01:24:47.472Z"
-        },
-        "moneda": {
-          "stringValue": "CUP"
-        },
-        "nombre": {
-          "stringValue": "Adaptador VGA a HDMI"
-        },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
-        },
-        "precio": {
-          "stringValue": "4600"
+        "nombreTienda": {
+          "stringValue": "DE TODO"
         },
         "estado": {
           "stringValue": "agotado"
@@ -1562,6 +1535,33 @@
               }
             ]
           }
+        },
+        "lat": {
+          "doubleValue": 20.033611457971954
+        },
+        "moneda": {
+          "stringValue": "CUP"
+        },
+        "tel": {
+          "stringValue": "58811896"
+        },
+        "lng": {
+          "doubleValue": -75.832244753837585
+        },
+        "nombre": {
+          "stringValue": "Adaptador VGA a HDMI"
+        },
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
+        "descripcion": {
+          "stringValue": ""
+        },
+        "esPrincipal": {
+          "booleanValue": false
+        },
+        "fecha": {
+          "timestampValue": "2026-07-15T01:24:47.472Z"
         }
       },
       "createTime": "2026-07-15T01:24:48.077585Z",
@@ -1570,62 +1570,62 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/QkZRqPnx0t9A0YQqDLZh",
       "fields": {
-        "moneda": {
-          "stringValue": "CUP"
-        },
-        "nombre": {
-          "stringValue": "Sabor Chocolate"
-        },
-        "esVariante": {
-          "booleanValue": true
-        },
-        "direccion": {
-          "stringValue": "Trocha #517 entre Avenida 12 de Agosto y Reloj . "
-        },
-        "estado": {
-          "stringValue": "disponible"
-        },
         "precio": {
           "stringValue": "2800"
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
-        },
-        "uidVendedor": {
-          "stringValue": "7hHzxWJx2weLrtjEAD9i2EvNOmO2"
-        },
-        "nombreTienda": {
-          "stringValue": "Nuvé Dulcería Premium "
-        },
-        "fecha": {
-          "timestampValue": "2026-10-28T02:45:24.612Z"
-        },
-        "tel": {
-          "stringValue": "+5354695388"
-        },
-        "usaFotosPadre": {
-          "booleanValue": true
-        },
-        "lng": {
-          "doubleValue": -82.36
-        },
-        "esPrincipal": {
-          "booleanValue": false
-        },
-        "lat": {
-          "doubleValue": 23.11
-        },
-        "productoPadreId": {
-          "stringValue": "mhWScwhmDgrks47PfzqS"
-        },
-        "fotos": {
-          "arrayValue": {}
         },
         "correo": {
           "stringValue": "nuve@bazarcuba.app"
         },
+        "usaFotosPadre": {
+          "booleanValue": true
+        },
+        "nombreTienda": {
+          "stringValue": "Nuvé Dulcería Premium "
+        },
+        "uidVendedor": {
+          "stringValue": "7hHzxWJx2weLrtjEAD9i2EvNOmO2"
+        },
+        "productoPadreId": {
+          "stringValue": "mhWScwhmDgrks47PfzqS"
+        },
+        "direccion": {
+          "stringValue": "Trocha #517 entre Avenida 12 de Agosto y Reloj . "
+        },
+        "lat": {
+          "doubleValue": 23.11
+        },
+        "estado": {
+          "stringValue": "disponible"
+        },
+        "fecha": {
+          "timestampValue": "2026-10-28T02:45:24.612Z"
+        },
+        "moneda": {
+          "stringValue": "CUP"
+        },
+        "esPrincipal": {
+          "booleanValue": false
+        },
+        "lng": {
+          "doubleValue": -82.36
+        },
+        "nombre": {
+          "stringValue": "Sabor Chocolate"
+        },
+        "tel": {
+          "stringValue": "+5354695388"
+        },
+        "esVariante": {
+          "booleanValue": true
+        },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
+        },
         "descripcion": {
           "stringValue": ""
+        },
+        "fotos": {
+          "arrayValue": {}
         }
       },
       "createTime": "2026-10-28T02:45:25.335409Z",
@@ -1634,59 +1634,59 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/RI2srYVQCUpZPgldqAB6",
       "fields": {
-        "tel": {
-          "stringValue": "+53 5 6051541"
-        },
         "direccion": {
           "stringValue": "Calle C #109 / 6 y 7, Rpto Agüero"
-        },
-        "esVariante": {
-          "booleanValue": true
-        },
-        "moneda": {
-          "stringValue": "CUP"
-        },
-        "usaFotosPadre": {
-          "booleanValue": true
         },
         "lng": {
           "doubleValue": -75.843998193740859
         },
-        "nombre": {
-          "stringValue": "Pizza de pollo"
-        },
-        "descripcion": {
-          "stringValue": ""
-        },
-        "productoPadreId": {
-          "stringValue": "GdPoKEYG6faeBGPCbrtl"
-        },
-        "lat": {
-          "doubleValue": 20.038210232675752
-        },
-        "esPrincipal": {
-          "booleanValue": false
-        },
         "estado": {
           "stringValue": "disponible"
+        },
+        "tel": {
+          "stringValue": "+53 5 6051541"
         },
         "precio": {
           "stringValue": "600"
         },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
+        "correo": {
+          "stringValue": "manuel@bazarcuba.app"
         },
         "fecha": {
           "timestampValue": "2026-09-02T21:54:50.730Z"
         },
-        "nombreTienda": {
-          "stringValue": "Dulceria- Panadería D'Roca "
-        },
         "uidVendedor": {
           "stringValue": "qPdHiY2S09TH5sIWZrTIfbYsRyl2"
         },
-        "correo": {
-          "stringValue": "manuel@bazarcuba.app"
+        "esVariante": {
+          "booleanValue": true
+        },
+        "esPrincipal": {
+          "booleanValue": false
+        },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
+        },
+        "moneda": {
+          "stringValue": "CUP"
+        },
+        "nombreTienda": {
+          "stringValue": "Dulceria- Panadería D'Roca "
+        },
+        "productoPadreId": {
+          "stringValue": "GdPoKEYG6faeBGPCbrtl"
+        },
+        "descripcion": {
+          "stringValue": ""
+        },
+        "lat": {
+          "doubleValue": 20.038210232675752
+        },
+        "nombre": {
+          "stringValue": "Pizza de pollo"
+        },
+        "usaFotosPadre": {
+          "booleanValue": true
         },
         "fotos": {
           "arrayValue": {}
@@ -1698,20 +1698,17 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/SZ2y8iTes4eS0mzop2rl",
       "fields": {
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
-        },
-        "tel": {
-          "stringValue": "58811896"
-        },
         "provincia": {
           "stringValue": "Santiago de Cuba"
         },
-        "lng": {
-          "doubleValue": -75.832244753837585
+        "nombreTienda": {
+          "stringValue": "DE TODO"
         },
-        "descripcion": {
-          "stringValue": ""
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
+        },
+        "lat": {
+          "doubleValue": 20.033611457971954
         },
         "fotos": {
           "arrayValue": {
@@ -1722,35 +1719,38 @@
             ]
           }
         },
-        "lat": {
-          "doubleValue": 20.033611457971954
-        },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
-        },
-        "esPrincipal": {
-          "booleanValue": true
-        },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
-        },
         "estado": {
           "stringValue": "disponible"
+        },
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
         },
         "precio": {
           "stringValue": ""
         },
+        "descripcion": {
+          "stringValue": ""
+        },
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
         "fecha": {
           "timestampValue": "2026-04-16T17:25:07.565Z"
         },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
+        "esPrincipal": {
+          "booleanValue": true
         },
         "nombre": {
           "stringValue": "Cable para cell"
         },
+        "tel": {
+          "stringValue": "58811896"
+        },
         "moneda": {
           "stringValue": "CUP"
+        },
+        "lng": {
+          "doubleValue": -75.832244753837585
         }
       },
       "createTime": "2026-04-16T17:25:09.927028Z",
@@ -1759,35 +1759,8 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/Sppsn1E0QnxSgRLIuX7P",
       "fields": {
-        "fecha": {
-          "timestampValue": "2026-09-29T23:37:03.459Z"
-        },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
-        },
-        "productoPadreId": {
-          "stringValue": "Byc9fXbIa2bVWRiRekEo"
-        },
-        "esPrincipal": {
-          "booleanValue": false
-        },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
-        },
         "lat": {
           "doubleValue": 20.033611457971954
-        },
-        "descripcion": {
-          "stringValue": ""
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
-        },
-        "tel": {
-          "stringValue": "58811896"
-        },
-        "esVariante": {
-          "booleanValue": true
         },
         "fotos": {
           "arrayValue": {
@@ -1798,17 +1771,8 @@
             ]
           }
         },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
-        },
-        "estado": {
-          "stringValue": "disponible"
-        },
-        "precio": {
-          "stringValue": "3500"
-        },
-        "usaFotosPadre": {
-          "booleanValue": false
+        "descripcion": {
+          "stringValue": ""
         },
         "provincia": {
           "stringValue": "Santiago de Cuba"
@@ -1816,11 +1780,47 @@
         "nombre": {
           "stringValue": "#2"
         },
+        "usaFotosPadre": {
+          "booleanValue": false
+        },
+        "esPrincipal": {
+          "booleanValue": false
+        },
+        "esVariante": {
+          "booleanValue": true
+        },
         "moneda": {
           "stringValue": "CUP"
         },
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
         "uidVendedor": {
           "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
+        },
+        "productoPadreId": {
+          "stringValue": "Byc9fXbIa2bVWRiRekEo"
+        },
+        "nombreTienda": {
+          "stringValue": "DE TODO"
+        },
+        "fecha": {
+          "timestampValue": "2026-09-29T23:37:03.459Z"
+        },
+        "estado": {
+          "stringValue": "disponible"
+        },
+        "tel": {
+          "stringValue": "58811896"
+        },
+        "lng": {
+          "doubleValue": -75.832244753837585
+        },
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
+        "precio": {
+          "stringValue": "3500"
         }
       },
       "createTime": "2026-09-29T23:37:02.649257Z",
@@ -1829,39 +1829,6 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/Ss5rsmOza5Nq2W6KbWme",
       "fields": {
-        "descripcion": {
-          "stringValue": ""
-        },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
-        },
-        "fecha": {
-          "timestampValue": "2026-05-25T04:07:32.609Z"
-        },
-        "precio": {
-          "stringValue": "1400"
-        },
-        "estado": {
-          "stringValue": "disponible"
-        },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
-        },
-        "esVariante": {
-          "booleanValue": true
-        },
-        "nombre": {
-          "stringValue": "Tipo B"
-        },
-        "esPrincipal": {
-          "booleanValue": false
-        },
-        "moneda": {
-          "stringValue": "CUP"
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
-        },
         "fotos": {
           "arrayValue": {
             "values": [
@@ -1877,26 +1844,59 @@
             ]
           }
         },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
+        "descripcion": {
+          "stringValue": ""
         },
-        "lat": {
-          "doubleValue": 20.033611457971954
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
         },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
-        },
-        "tel": {
-          "stringValue": "58811896"
+        "esVariante": {
+          "booleanValue": true
         },
         "productoPadreId": {
           "stringValue": "SZ2y8iTes4eS0mzop2rl"
         },
+        "nombreTienda": {
+          "stringValue": "DE TODO"
+        },
+        "nombre": {
+          "stringValue": "Tipo B"
+        },
+        "tel": {
+          "stringValue": "58811896"
+        },
+        "esPrincipal": {
+          "booleanValue": false
+        },
         "lng": {
           "doubleValue": -75.832244753837585
         },
+        "moneda": {
+          "stringValue": "CUP"
+        },
         "usaFotosPadre": {
           "booleanValue": false
+        },
+        "lat": {
+          "doubleValue": 20.033611457971954
+        },
+        "fecha": {
+          "timestampValue": "2026-05-25T04:07:32.609Z"
+        },
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
+        },
+        "estado": {
+          "stringValue": "disponible"
+        },
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
+        "precio": {
+          "stringValue": "1400"
         }
       },
       "createTime": "2026-05-25T04:07:33.479736Z",
@@ -1905,59 +1905,47 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/TeAq96PpmRzDV9QZKGrq",
       "fields": {
-        "esVariante": {
-          "booleanValue": true
-        },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
-        },
-        "descripcion": {
-          "stringValue": ""
-        },
         "esPrincipal": {
           "booleanValue": false
-        },
-        "usaFotosPadre": {
-          "booleanValue": false
-        },
-        "fecha": {
-          "timestampValue": "2026-07-27T01:15:03.004Z"
-        },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
-        },
-        "precio": {
-          "stringValue": "8000"
-        },
-        "estado": {
-          "stringValue": "agotado"
-        },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
         },
         "lat": {
           "doubleValue": 20.033611457971954
         },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
-        },
         "moneda": {
           "stringValue": "CUP"
         },
-        "lng": {
-          "doubleValue": -75.832244753837585
+        "productoPadreId": {
+          "stringValue": "gppq1Atlv9ZNwHTwqwn0"
+        },
+        "esVariante": {
+          "booleanValue": true
+        },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
         },
         "nombre": {
           "stringValue": "#1"
         },
-        "tel": {
-          "stringValue": "58811896"
+        "fecha": {
+          "timestampValue": "2026-07-27T01:15:03.004Z"
         },
-        "productoPadreId": {
-          "stringValue": "gppq1Atlv9ZNwHTwqwn0"
+        "descripcion": {
+          "stringValue": ""
+        },
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
+        "precio": {
+          "stringValue": "8000"
+        },
+        "nombreTienda": {
+          "stringValue": "DE TODO"
+        },
+        "usaFotosPadre": {
+          "booleanValue": false
         },
         "fotos": {
           "arrayValue": {
@@ -1979,6 +1967,18 @@
               }
             ]
           }
+        },
+        "estado": {
+          "stringValue": "agotado"
+        },
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
+        },
+        "tel": {
+          "stringValue": "58811896"
+        },
+        "lng": {
+          "doubleValue": -75.832244753837585
         }
       },
       "createTime": "2026-07-27T01:15:06.698519Z",
@@ -1987,26 +1987,17 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/ULZ2sC1k8kZ9aa2ZJ1G5",
       "fields": {
-        "usaFotosPadre": {
-          "booleanValue": false
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
-        },
-        "tel": {
-          "stringValue": "58811896"
-        },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
-        },
-        "lat": {
-          "doubleValue": 20.033611457971954
+        "moneda": {
+          "stringValue": "CUP"
         },
         "descripcion": {
           "stringValue": ""
+        },
+        "nombre": {
+          "stringValue": "Iphone"
+        },
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
         },
         "esPrincipal": {
           "booleanValue": false
@@ -2020,35 +2011,44 @@
             ]
           }
         },
+        "lat": {
+          "doubleValue": 20.033611457971954
+        },
         "productoPadreId": {
           "stringValue": "SZ2y8iTes4eS0mzop2rl"
-        },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
-        },
-        "estado": {
-          "stringValue": "agotado"
-        },
-        "precio": {
-          "stringValue": "800"
-        },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
-        },
-        "esVariante": {
-          "booleanValue": true
         },
         "nombreTienda": {
           "stringValue": "DE TODO"
         },
-        "moneda": {
-          "stringValue": "CUP"
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
         },
-        "nombre": {
-          "stringValue": "Iphone"
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
+        },
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
+        "precio": {
+          "stringValue": "800"
+        },
+        "lng": {
+          "doubleValue": -75.832244753837585
+        },
+        "tel": {
+          "stringValue": "58811896"
+        },
+        "usaFotosPadre": {
+          "booleanValue": false
         },
         "fecha": {
           "timestampValue": "2026-05-25T04:06:16.019Z"
+        },
+        "estado": {
+          "stringValue": "agotado"
+        },
+        "esVariante": {
+          "booleanValue": true
         }
       },
       "createTime": "2026-05-25T04:06:19.774357Z",
@@ -2057,38 +2057,35 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/UuRFazwmiOIZZd6ODWYC",
       "fields": {
+        "lng": {
+          "doubleValue": -75.832244753837585
+        },
         "tel": {
           "stringValue": "58811896"
-        },
-        "esPrincipal": {
-          "booleanValue": false
-        },
-        "nombre": {
-          "stringValue": "Mouse"
         },
         "fecha": {
           "timestampValue": "2026-06-28T04:11:37.317Z"
         },
-        "lng": {
-          "doubleValue": -75.832244753837585
+        "estado": {
+          "stringValue": "agotado"
         },
-        "moneda": {
-          "stringValue": "CUP"
+        "esPrincipal": {
+          "booleanValue": false
         },
-        "lat": {
-          "doubleValue": 20.033611457971954
+        "descripcion": {
+          "stringValue": ""
+        },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
         },
         "nombreTienda": {
           "stringValue": "DE TODO"
         },
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
         "precio": {
           "stringValue": "3000"
-        },
-        "estado": {
-          "stringValue": "agotado"
-        },
-        "descripcion": {
-          "stringValue": ""
         },
         "fotos": {
           "arrayValue": {
@@ -2102,17 +2099,20 @@
             ]
           }
         },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
+        "nombre": {
+          "stringValue": "Mouse"
         },
         "direccion": {
           "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
         },
+        "lat": {
+          "doubleValue": 20.033611457971954
+        },
+        "moneda": {
+          "stringValue": "CUP"
+        },
         "uidVendedor": {
           "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
-        },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
         }
       },
       "createTime": "2026-06-28T04:11:36.835927Z",
@@ -2121,35 +2121,47 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/VI9MF3M9Ui0ftlRg4JBU",
       "fields": {
-        "direccion": {
-          "stringValue": "Trocha #517 entre Avenida 12 de Agosto y Reloj . "
-        },
-        "esPrincipal": {
-          "booleanValue": false
+        "precio": {
+          "stringValue": "2800"
         },
         "correo": {
           "stringValue": "nuve@bazarcuba.app"
         },
-        "tel": {
-          "stringValue": "+5354695388"
+        "productoPadreId": {
+          "stringValue": "mhWScwhmDgrks47PfzqS"
         },
         "lng": {
           "doubleValue": -82.36
         },
-        "descripcion": {
-          "stringValue": ""
-        },
-        "fotos": {
-          "arrayValue": {}
-        },
-        "productoPadreId": {
-          "stringValue": "mhWScwhmDgrks47PfzqS"
+        "tel": {
+          "stringValue": "+5354695388"
         },
         "provincia": {
           "stringValue": "Santiago de Cuba"
         },
+        "estado": {
+          "stringValue": "disponible"
+        },
+        "fecha": {
+          "timestampValue": "2026-10-28T02:45:25.226Z"
+        },
+        "uidVendedor": {
+          "stringValue": "7hHzxWJx2weLrtjEAD9i2EvNOmO2"
+        },
+        "moneda": {
+          "stringValue": "CUP"
+        },
         "nombreTienda": {
           "stringValue": "Nuvé Dulcería Premium "
+        },
+        "usaFotosPadre": {
+          "booleanValue": true
+        },
+        "nombre": {
+          "stringValue": "Sabor Maní"
+        },
+        "esPrincipal": {
+          "booleanValue": false
         },
         "lat": {
           "doubleValue": 23.11
@@ -2157,26 +2169,14 @@
         "esVariante": {
           "booleanValue": true
         },
-        "estado": {
-          "stringValue": "disponible"
+        "descripcion": {
+          "stringValue": ""
         },
-        "precio": {
-          "stringValue": "2800"
+        "direccion": {
+          "stringValue": "Trocha #517 entre Avenida 12 de Agosto y Reloj . "
         },
-        "fecha": {
-          "timestampValue": "2026-10-28T02:45:25.226Z"
-        },
-        "moneda": {
-          "stringValue": "CUP"
-        },
-        "usaFotosPadre": {
-          "booleanValue": true
-        },
-        "uidVendedor": {
-          "stringValue": "7hHzxWJx2weLrtjEAD9i2EvNOmO2"
-        },
-        "nombre": {
-          "stringValue": "Sabor Maní"
+        "fotos": {
+          "arrayValue": {}
         }
       },
       "createTime": "2026-10-28T02:45:25.841750Z",
@@ -2188,35 +2188,50 @@
         "esVariante": {
           "booleanValue": true
         },
-        "nombre": {
-          "stringValue": "#3"
-        },
-        "productoPadreId": {
-          "stringValue": "Byc9fXbIa2bVWRiRekEo"
+        "lat": {
+          "doubleValue": 20.033611457971954
         },
         "uidVendedor": {
           "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
         },
-        "usaFotosPadre": {
-          "booleanValue": false
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
         },
         "moneda": {
           "stringValue": "CUP"
         },
+        "productoPadreId": {
+          "stringValue": "Byc9fXbIa2bVWRiRekEo"
+        },
+        "nombre": {
+          "stringValue": "#3"
+        },
         "fecha": {
           "timestampValue": "2026-09-29T23:37:47.780Z"
+        },
+        "descripcion": {
+          "stringValue": ""
         },
         "estado": {
           "stringValue": "disponible"
         },
-        "precio": {
-          "stringValue": "3500"
+        "usaFotosPadre": {
+          "booleanValue": false
         },
         "tel": {
           "stringValue": "58811896"
         },
+        "nombreTienda": {
+          "stringValue": "DE TODO"
+        },
         "lng": {
           "doubleValue": -75.832244753837585
+        },
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
+        "precio": {
+          "stringValue": "3500"
         },
         "fotos": {
           "arrayValue": {
@@ -2227,26 +2242,11 @@
             ]
           }
         },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
-        },
-        "descripcion": {
-          "stringValue": ""
-        },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
-        },
-        "lat": {
-          "doubleValue": 20.033611457971954
-        },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
+        "esPrincipal": {
+          "booleanValue": false
         },
         "provincia": {
           "stringValue": "Santiago de Cuba"
-        },
-        "esPrincipal": {
-          "booleanValue": false
         }
       },
       "createTime": "2026-09-29T23:37:47.033868Z",
@@ -2261,6 +2261,39 @@
         "correo": {
           "stringValue": "manuel@bazarcuba.app"
         },
+        "precio": {
+          "stringValue": "250"
+        },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
+        },
+        "estado": {
+          "stringValue": "agotado"
+        },
+        "descripcion": {
+          "stringValue": ""
+        },
+        "lng": {
+          "doubleValue": -75.843998193740859
+        },
+        "tel": {
+          "stringValue": "+53 5 6051541"
+        },
+        "fecha": {
+          "timestampValue": "2026-09-07T21:09:35.714Z"
+        },
+        "lat": {
+          "doubleValue": 20.038210232675752
+        },
+        "moneda": {
+          "stringValue": "CUP"
+        },
+        "nombre": {
+          "stringValue": "Tartaletas "
+        },
+        "uidVendedor": {
+          "stringValue": "qPdHiY2S09TH5sIWZrTIfbYsRyl2"
+        },
         "fotos": {
           "arrayValue": {
             "values": [
@@ -2270,44 +2303,11 @@
             ]
           }
         },
-        "tel": {
-          "stringValue": "+53 5 6051541"
-        },
-        "lng": {
-          "doubleValue": -75.843998193740859
-        },
-        "descripcion": {
-          "stringValue": ""
-        },
-        "lat": {
-          "doubleValue": 20.038210232675752
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
-        },
-        "fecha": {
-          "timestampValue": "2026-09-07T21:09:35.714Z"
-        },
-        "estado": {
-          "stringValue": "agotado"
-        },
-        "precio": {
-          "stringValue": "250"
-        },
-        "nombre": {
-          "stringValue": "Tartaletas "
-        },
-        "uidVendedor": {
-          "stringValue": "qPdHiY2S09TH5sIWZrTIfbYsRyl2"
-        },
         "direccion": {
           "stringValue": "Calle C #109 / 6 y 7, Rpto Agüero"
         },
         "nombreTienda": {
           "stringValue": "Dulceria- Panadería D'Roca "
-        },
-        "moneda": {
-          "stringValue": "CUP"
         }
       },
       "createTime": "2026-09-07T21:09:38.428515Z",
@@ -2316,23 +2316,56 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/VpBSdYNGMSjNlph6nS5d",
       "fields": {
+        "moneda": {
+          "stringValue": "CUP"
+        },
+        "nombre": {
+          "stringValue": "#2"
+        },
         "uidVendedor": {
           "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
-        },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
-        },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
         },
         "usaFotosPadre": {
           "booleanValue": false
         },
+        "lng": {
+          "doubleValue": -75.832244753837585
+        },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
+        },
+        "tel": {
+          "stringValue": "58811896"
+        },
+        "fecha": {
+          "timestampValue": "2026-06-28T02:47:54.029Z"
+        },
+        "nombreTienda": {
+          "stringValue": "DE TODO"
+        },
+        "lat": {
+          "doubleValue": 20.033611457971954
+        },
+        "esPrincipal": {
+          "booleanValue": false
+        },
+        "productoPadreId": {
+          "stringValue": "tG03WoXN3B8BlcrFHD0p"
+        },
+        "precio": {
+          "stringValue": "3300"
+        },
         "correo": {
           "stringValue": "norges@bazarcuba.app"
+        },
+        "esVariante": {
+          "booleanValue": true
+        },
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
+        "estado": {
+          "stringValue": "agotado"
         },
         "fotos": {
           "arrayValue": {
@@ -2349,41 +2382,8 @@
             ]
           }
         },
-        "moneda": {
-          "stringValue": "CUP"
-        },
-        "esVariante": {
-          "booleanValue": true
-        },
-        "nombre": {
-          "stringValue": "#2"
-        },
         "descripcion": {
           "stringValue": ""
-        },
-        "lat": {
-          "doubleValue": 20.033611457971954
-        },
-        "esPrincipal": {
-          "booleanValue": false
-        },
-        "precio": {
-          "stringValue": "3300"
-        },
-        "estado": {
-          "stringValue": "agotado"
-        },
-        "tel": {
-          "stringValue": "58811896"
-        },
-        "fecha": {
-          "timestampValue": "2026-06-28T02:47:54.029Z"
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
-        },
-        "productoPadreId": {
-          "stringValue": "tG03WoXN3B8BlcrFHD0p"
         }
       },
       "createTime": "2026-06-28T02:47:53.443799Z",
@@ -2392,35 +2392,23 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/WOiWuBbYNHseYMjMTyHw",
       "fields": {
-        "nombreTienda": {
-          "stringValue": "DE TODO"
-        },
-        "fecha": {
-          "timestampValue": "2026-04-24T18:37:18.926Z"
-        },
         "direccion": {
           "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
         },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
-        },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
+        "moneda": {
+          "stringValue": "CUP"
         },
         "nombre": {
           "stringValue": "Cable para TP-Link"
         },
-        "tel": {
-          "stringValue": "58811896"
+        "descripcion": {
+          "stringValue": "5V a 9V"
+        },
+        "lat": {
+          "doubleValue": 20.033611457971954
         },
         "esPrincipal": {
           "booleanValue": false
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
         },
         "fotos": {
           "arrayValue": {
@@ -2437,20 +2425,32 @@
             ]
           }
         },
-        "lat": {
-          "doubleValue": 20.033611457971954
-        },
-        "moneda": {
-          "stringValue": "CUP"
-        },
-        "descripcion": {
-          "stringValue": "5V a 9V"
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
         },
         "precio": {
           "stringValue": "2300"
         },
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
+        "nombreTienda": {
+          "stringValue": "DE TODO"
+        },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
+        },
+        "tel": {
+          "stringValue": "58811896"
+        },
+        "lng": {
+          "doubleValue": -75.832244753837585
+        },
         "estado": {
           "stringValue": "agotado"
+        },
+        "fecha": {
+          "timestampValue": "2026-04-24T18:37:18.926Z"
         }
       },
       "createTime": "2026-04-24T18:37:19.436888Z",
@@ -2459,14 +2459,20 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/X4k7vF8HIMqtuj63eupM",
       "fields": {
+        "moneda": {
+          "stringValue": "CUP"
+        },
+        "nombre": {
+          "stringValue": "Cajitas 5V a 1A"
+        },
+        "tel": {
+          "stringValue": "58811896"
+        },
         "uidVendedor": {
           "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
         },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
+        "lng": {
+          "doubleValue": -75.832244753837585
         },
         "fecha": {
           "timestampValue": "2026-04-05T18:56:15.927Z"
@@ -2474,14 +2480,29 @@
         "direccion": {
           "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
         },
+        "descripcion": {
+          "stringValue": "Para que equipos que necesiten un 1A, bocinas bluetooth, audífonos bluetooth, lámparas, linternas, máquinas de pelar, etc."
+        },
+        "precio": {
+          "stringValue": "700"
+        },
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
+        },
+        "nombreTienda": {
+          "stringValue": "DE TODO"
+        },
         "lat": {
           "doubleValue": 20.033611457971954
         },
-        "lng": {
-          "doubleValue": -75.832244753837585
+        "estado": {
+          "stringValue": "disponible"
         },
-        "descripcion": {
-          "stringValue": "Para que equipos que necesiten un 1A, bocinas bluetooth, audífonos bluetooth, lámparas, linternas, máquinas de pelar, etc."
+        "esPrincipal": {
+          "booleanValue": false
         },
         "fotos": {
           "arrayValue": {
@@ -2491,27 +2512,6 @@
               }
             ]
           }
-        },
-        "tel": {
-          "stringValue": "58811896"
-        },
-        "estado": {
-          "stringValue": "disponible"
-        },
-        "precio": {
-          "stringValue": "700"
-        },
-        "nombre": {
-          "stringValue": "Cajitas 5V a 1A"
-        },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
-        },
-        "esPrincipal": {
-          "booleanValue": false
-        },
-        "moneda": {
-          "stringValue": "CUP"
         }
       },
       "createTime": "2026-04-05T18:56:18.583673Z",
@@ -2520,44 +2520,35 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/Z8m4RA6tf3IFNw9WuqMv",
       "fields": {
-        "productoPadreId": {
-          "stringValue": "mhWScwhmDgrks47PfzqS"
-        },
-        "lat": {
-          "doubleValue": 23.11
+        "precio": {
+          "stringValue": "2800"
         },
         "correo": {
           "stringValue": "nuve@bazarcuba.app"
         },
-        "tel": {
-          "stringValue": "+5354695388"
-        },
-        "usaFotosPadre": {
-          "booleanValue": true
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
+        "descripcion": {
+          "stringValue": ""
         },
         "lng": {
           "doubleValue": -82.36
         },
-        "esVariante": {
+        "usaFotosPadre": {
           "booleanValue": true
         },
-        "direccion": {
-          "stringValue": "Trocha #517 entre Avenida 12 de Agosto y Reloj . "
+        "tel": {
+          "stringValue": "+5354695388"
         },
-        "uidVendedor": {
-          "stringValue": "7hHzxWJx2weLrtjEAD9i2EvNOmO2"
+        "estado": {
+          "stringValue": "disponible"
         },
         "fecha": {
           "timestampValue": "2026-10-28T02:45:24.942Z"
         },
-        "precio": {
-          "stringValue": "2800"
+        "productoPadreId": {
+          "stringValue": "mhWScwhmDgrks47PfzqS"
         },
-        "estado": {
-          "stringValue": "disponible"
+        "direccion": {
+          "stringValue": "Trocha #517 entre Avenida 12 de Agosto y Reloj . "
         },
         "esPrincipal": {
           "booleanValue": false
@@ -2565,14 +2556,23 @@
         "nombreTienda": {
           "stringValue": "Nuvé Dulcería Premium "
         },
-        "descripcion": {
-          "stringValue": ""
-        },
         "moneda": {
           "stringValue": "CUP"
         },
+        "uidVendedor": {
+          "stringValue": "7hHzxWJx2weLrtjEAD9i2EvNOmO2"
+        },
         "nombre": {
           "stringValue": "Sabor coco"
+        },
+        "esVariante": {
+          "booleanValue": true
+        },
+        "lat": {
+          "doubleValue": 23.11
+        },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
         },
         "fotos": {
           "arrayValue": {}
@@ -2584,20 +2584,8 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/aO6H63t0nAEUf0oPjZL0",
       "fields": {
-        "moneda": {
-          "stringValue": "CUP"
-        },
-        "productoPadreId": {
-          "stringValue": "q112blDYITOKwMjTYjO3"
-        },
-        "nombre": {
-          "stringValue": "Entrada C"
-        },
-        "estado": {
-          "stringValue": "agotado"
-        },
-        "precio": {
-          "stringValue": "1550"
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
         },
         "fotos": {
           "arrayValue": {
@@ -2611,44 +2599,56 @@
             ]
           }
         },
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
+        "precio": {
+          "stringValue": "1550"
+        },
+        "esPrincipal": {
+          "booleanValue": false
+        },
+        "descripcion": {
+          "stringValue": ""
+        },
+        "lat": {
+          "doubleValue": 20.033611457971954
+        },
+        "estado": {
+          "stringValue": "agotado"
+        },
+        "lng": {
+          "doubleValue": -75.832244753837585
+        },
+        "nombre": {
+          "stringValue": "Entrada C"
+        },
+        "tel": {
+          "stringValue": "58811896"
+        },
+        "fecha": {
+          "timestampValue": "2026-04-07T19:16:19.296Z"
+        },
+        "moneda": {
+          "stringValue": "CUP"
+        },
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
+        "productoPadreId": {
+          "stringValue": "q112blDYITOKwMjTYjO3"
+        },
         "usaFotosPadre": {
           "booleanValue": false
         },
         "uidVendedor": {
           "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
         },
-        "lat": {
-          "doubleValue": 20.033611457971954
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
-        },
-        "esPrincipal": {
-          "booleanValue": false
-        },
-        "tel": {
-          "stringValue": "58811896"
-        },
-        "esVariante": {
-          "booleanValue": true
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
-        },
-        "descripcion": {
-          "stringValue": ""
-        },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
-        },
         "nombreTienda": {
           "stringValue": "DE TODO"
         },
-        "fecha": {
-          "timestampValue": "2026-04-07T19:16:19.296Z"
-        },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
+        "esVariante": {
+          "booleanValue": true
         }
       },
       "createTime": "2026-04-07T19:16:19.352012Z",
@@ -2657,11 +2657,41 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/ak7Mm7ZnPe7y0xqsG8bJ",
       "fields": {
-        "esVariante": {
-          "booleanValue": true
+        "fecha": {
+          "timestampValue": "2026-04-15T02:15:18.830Z"
         },
         "productoPadreId": {
           "stringValue": "qG7uls1WYlIkkcagf3rL"
+        },
+        "esVariante": {
+          "booleanValue": true
+        },
+        "lng": {
+          "doubleValue": -75.832244753837585
+        },
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
+        "precio": {
+          "stringValue": "850"
+        },
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
+        "tel": {
+          "stringValue": "58811896"
+        },
+        "estado": {
+          "stringValue": "disponible"
+        },
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
+        },
+        "nombre": {
+          "stringValue": "#3"
+        },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
         },
         "fotos": {
           "arrayValue": {
@@ -2672,41 +2702,14 @@
             ]
           }
         },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
-        },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
+        "esPrincipal": {
+          "booleanValue": false
         },
         "moneda": {
           "stringValue": "CUP"
         },
-        "lat": {
-          "doubleValue": 20.033611457971954
-        },
-        "tel": {
-          "stringValue": "58811896"
-        },
-        "esPrincipal": {
-          "booleanValue": false
-        },
-        "nombre": {
-          "stringValue": "#3"
-        },
         "nombreTienda": {
           "stringValue": "DE TODO"
-        },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
-        },
-        "precio": {
-          "stringValue": "850"
-        },
-        "estado": {
-          "stringValue": "disponible"
         },
         "descripcion": {
           "stringValue": ""
@@ -2714,11 +2717,8 @@
         "usaFotosPadre": {
           "booleanValue": false
         },
-        "fecha": {
-          "timestampValue": "2026-04-15T02:15:18.830Z"
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
+        "lat": {
+          "doubleValue": 20.033611457971954
         }
       },
       "createTime": "2026-04-15T02:15:20.713142Z",
@@ -2727,8 +2727,44 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/eGlV4ds9LIgKMeoWbibz",
       "fields": {
+        "fecha": {
+          "timestampValue": "2026-09-29T23:36:02.538Z"
+        },
+        "tel": {
+          "stringValue": "58811896"
+        },
+        "usaFotosPadre": {
+          "booleanValue": false
+        },
+        "productoPadreId": {
+          "stringValue": "Byc9fXbIa2bVWRiRekEo"
+        },
+        "lng": {
+          "doubleValue": -75.832244753837585
+        },
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
+        "estado": {
+          "stringValue": "disponible"
+        },
+        "nombreTienda": {
+          "stringValue": "DE TODO"
+        },
         "esVariante": {
           "booleanValue": true
+        },
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
+        },
+        "precio": {
+          "stringValue": "3500"
+        },
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
+        "esPrincipal": {
+          "booleanValue": false
         },
         "fotos": {
           "arrayValue": {
@@ -2739,56 +2775,20 @@
             ]
           }
         },
-        "precio": {
-          "stringValue": "3500"
-        },
-        "estado": {
-          "stringValue": "disponible"
-        },
-        "esPrincipal": {
-          "booleanValue": false
-        },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
-        },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
-        },
-        "tel": {
-          "stringValue": "58811896"
-        },
-        "descripcion": {
-          "stringValue": ""
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
-        },
         "provincia": {
           "stringValue": "Santiago de Cuba"
         },
         "nombre": {
           "stringValue": "#1"
         },
+        "descripcion": {
+          "stringValue": ""
+        },
         "moneda": {
           "stringValue": "CUP"
         },
         "lat": {
           "doubleValue": 20.033611457971954
-        },
-        "fecha": {
-          "timestampValue": "2026-09-29T23:36:02.538Z"
-        },
-        "usaFotosPadre": {
-          "booleanValue": false
-        },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
-        },
-        "productoPadreId": {
-          "stringValue": "Byc9fXbIa2bVWRiRekEo"
-        },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
         }
       },
       "createTime": "2026-09-29T23:36:02.283093Z",
@@ -2797,50 +2797,38 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/euuoApHXIbKD1LFMqgOw",
       "fields": {
-        "esVariante": {
-          "booleanValue": true
-        },
-        "descripcion": {
-          "stringValue": ""
-        },
-        "lat": {
-          "doubleValue": 23.11
-        },
-        "fotos": {
-          "arrayValue": {}
-        },
         "esPrincipal": {
           "booleanValue": false
         },
-        "lng": {
-          "doubleValue": -82.36
-        },
-        "tel": {
-          "stringValue": "+5354695388"
-        },
-        "correo": {
-          "stringValue": "nuve@bazarcuba.app"
+        "fecha": {
+          "timestampValue": "2026-10-28T02:45:24.328Z"
         },
         "usaFotosPadre": {
           "booleanValue": true
         },
-        "moneda": {
-          "stringValue": "CUP"
+        "tel": {
+          "stringValue": "+5354695388"
         },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
-        },
-        "uidVendedor": {
-          "stringValue": "7hHzxWJx2weLrtjEAD9i2EvNOmO2"
+        "lng": {
+          "doubleValue": -82.36
         },
         "nombre": {
           "stringValue": "Sabor Tres Leches"
         },
+        "descripcion": {
+          "stringValue": ""
+        },
+        "direccion": {
+          "stringValue": "Trocha #517 entre Avenida 12 de Agosto y Reloj . "
+        },
+        "moneda": {
+          "stringValue": "CUP"
+        },
         "nombreTienda": {
           "stringValue": "Nuvé Dulcería Premium "
         },
-        "precio": {
-          "stringValue": "3300"
+        "fotos": {
+          "arrayValue": {}
         },
         "estado": {
           "stringValue": "disponible"
@@ -2848,11 +2836,23 @@
         "productoPadreId": {
           "stringValue": "mhWScwhmDgrks47PfzqS"
         },
-        "fecha": {
-          "timestampValue": "2026-10-28T02:45:24.328Z"
+        "lat": {
+          "doubleValue": 23.11
         },
-        "direccion": {
-          "stringValue": "Trocha #517 entre Avenida 12 de Agosto y Reloj . "
+        "esVariante": {
+          "booleanValue": true
+        },
+        "uidVendedor": {
+          "stringValue": "7hHzxWJx2weLrtjEAD9i2EvNOmO2"
+        },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
+        },
+        "correo": {
+          "stringValue": "nuve@bazarcuba.app"
+        },
+        "precio": {
+          "stringValue": "3300"
         }
       },
       "createTime": "2026-10-28T02:45:25.010837Z",
@@ -2861,11 +2861,56 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/g4umJmrqFtvzYLUjaRWU",
       "fields": {
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
+        "precio": {
+          "stringValue": "4500"
+        },
+        "lng": {
+          "doubleValue": -75.832244753837585
+        },
+        "usaFotosPadre": {
+          "booleanValue": false
+        },
+        "tel": {
+          "stringValue": "58811896"
+        },
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
+        },
+        "estado": {
+          "stringValue": "disponible"
+        },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
+        },
+        "fecha": {
+          "timestampValue": "2026-06-27T05:13:51.029Z"
+        },
+        "moneda": {
+          "stringValue": "CUP"
+        },
+        "esPrincipal": {
+          "booleanValue": false
         },
         "nombre": {
           "stringValue": "Color marrón # 38 y 39"
+        },
+        "nombreTienda": {
+          "stringValue": "DE TODO"
+        },
+        "lat": {
+          "doubleValue": 20.033611457971954
+        },
+        "esVariante": {
+          "booleanValue": true
+        },
+        "descripcion": {
+          "stringValue": ""
+        },
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
         },
         "fotos": {
           "arrayValue": {
@@ -2875,51 +2920,6 @@
               }
             ]
           }
-        },
-        "moneda": {
-          "stringValue": "CUP"
-        },
-        "lat": {
-          "doubleValue": 20.033611457971954
-        },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
-        },
-        "estado": {
-          "stringValue": "disponible"
-        },
-        "precio": {
-          "stringValue": "4500"
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
-        },
-        "tel": {
-          "stringValue": "58811896"
-        },
-        "esPrincipal": {
-          "booleanValue": false
-        },
-        "fecha": {
-          "timestampValue": "2026-06-27T05:13:51.029Z"
-        },
-        "usaFotosPadre": {
-          "booleanValue": false
-        },
-        "esVariante": {
-          "booleanValue": true
-        },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
-        },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
-        },
-        "descripcion": {
-          "stringValue": ""
         },
         "productoPadreId": {
           "stringValue": "r3txhZDQBqqZKNybm3Cd"
@@ -2931,44 +2931,17 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/gppq1Atlv9ZNwHTwqwn0",
       "fields": {
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
-        },
-        "descripcion": {
-          "stringValue": ""
-        },
         "esPrincipal": {
           "booleanValue": true
-        },
-        "fecha": {
-          "timestampValue": "2026-06-28T02:30:05.139Z"
-        },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
-        },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
-        },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
-        },
-        "estado": {
-          "stringValue": "agotado"
-        },
-        "precio": {
-          "stringValue": "6700"
-        },
-        "lat": {
-          "doubleValue": 20.033611457971954
         },
         "moneda": {
           "stringValue": "CUP"
         },
-        "lng": {
-          "doubleValue": -75.832244753837585
-        },
         "provincia": {
           "stringValue": "Santiago de Cuba"
+        },
+        "nombreTienda": {
+          "stringValue": "DE TODO"
         },
         "nombre": {
           "stringValue": "Bocina Bluetooth "
@@ -2990,6 +2963,33 @@
               }
             ]
           }
+        },
+        "lng": {
+          "doubleValue": -75.832244753837585
+        },
+        "descripcion": {
+          "stringValue": ""
+        },
+        "precio": {
+          "stringValue": "6700"
+        },
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
+        "lat": {
+          "doubleValue": 20.033611457971954
+        },
+        "estado": {
+          "stringValue": "agotado"
+        },
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
+        },
+        "fecha": {
+          "timestampValue": "2026-06-28T02:30:05.139Z"
         }
       },
       "createTime": "2026-06-28T02:30:04.533334Z",
@@ -2998,41 +2998,38 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/i9jClTuL2XBBKJLOe0Bp",
       "fields": {
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
-        },
-        "esPrincipal": {
-          "booleanValue": false
-        },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
-        },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
-        },
-        "fecha": {
-          "timestampValue": "2026-04-07T19:16:15.581Z"
-        },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
-        },
-        "descripcion": {
-          "stringValue": ""
+        "moneda": {
+          "stringValue": "CUP"
         },
         "usaFotosPadre": {
           "booleanValue": false
         },
-        "estado": {
-          "stringValue": "disponible"
+        "descripcion": {
+          "stringValue": ""
         },
-        "precio": {
-          "stringValue": "1950"
+        "nombre": {
+          "stringValue": "Entrada USB"
         },
-        "lat": {
-          "doubleValue": 20.033611457971954
+        "esPrincipal": {
+          "booleanValue": false
         },
-        "moneda": {
-          "stringValue": "CUP"
+        "tel": {
+          "stringValue": "58811896"
+        },
+        "esVariante": {
+          "booleanValue": true
+        },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
+        },
+        "productoPadreId": {
+          "stringValue": "q112blDYITOKwMjTYjO3"
+        },
+        "nombreTienda": {
+          "stringValue": "DE TODO"
+        },
+        "lng": {
+          "doubleValue": -75.832244753837585
         },
         "fotos": {
           "arrayValue": {
@@ -3049,20 +3046,23 @@
         "uidVendedor": {
           "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
         },
-        "esVariante": {
-          "booleanValue": true
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
         },
-        "lng": {
-          "doubleValue": -75.832244753837585
+        "precio": {
+          "stringValue": "1950"
         },
-        "productoPadreId": {
-          "stringValue": "q112blDYITOKwMjTYjO3"
+        "lat": {
+          "doubleValue": 20.033611457971954
         },
-        "tel": {
-          "stringValue": "58811896"
+        "estado": {
+          "stringValue": "disponible"
         },
-        "nombre": {
-          "stringValue": "Entrada USB"
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
+        "fecha": {
+          "timestampValue": "2026-04-07T19:16:15.581Z"
         }
       },
       "createTime": "2026-04-07T19:16:15.670996Z",
@@ -3071,32 +3071,17 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/kw3Jezjdv1eGUQjbUMHX",
       "fields": {
-        "lat": {
-          "doubleValue": 20.038210232675752
-        },
-        "fecha": {
-          "timestampValue": "2026-09-04T22:35:11.492Z"
-        },
-        "tel": {
-          "stringValue": "+53 5 6051541"
-        },
-        "precio": {
-          "stringValue": "600"
-        },
-        "estado": {
-          "stringValue": "disponible"
-        },
-        "lng": {
-          "doubleValue": -75.843998193740859
-        },
-        "nombre": {
-          "stringValue": "Ensalada de Spaghetti "
-        },
         "uidVendedor": {
           "stringValue": "qPdHiY2S09TH5sIWZrTIfbYsRyl2"
         },
         "moneda": {
           "stringValue": "CUP"
+        },
+        "nombre": {
+          "stringValue": "Ensalada de Spaghetti "
+        },
+        "lng": {
+          "doubleValue": -75.843998193740859
         },
         "fotos": {
           "arrayValue": {
@@ -3107,23 +3092,38 @@
             ]
           }
         },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
+        },
+        "tel": {
+          "stringValue": "+53 5 6051541"
+        },
+        "nombreTienda": {
+          "stringValue": "Dulceria- Panadería D'Roca "
+        },
+        "precio": {
+          "stringValue": "600"
+        },
         "correo": {
           "stringValue": "manuel@bazarcuba.app"
+        },
+        "lat": {
+          "doubleValue": 20.038210232675752
+        },
+        "descripcion": {
+          "stringValue": "La mejor ensalada fría para compartir en casa!!!"
+        },
+        "estado": {
+          "stringValue": "disponible"
+        },
+        "fecha": {
+          "timestampValue": "2026-09-04T22:35:11.492Z"
         },
         "esPrincipal": {
           "booleanValue": false
         },
         "direccion": {
           "stringValue": "Calle C #109 / 6 y 7, Rpto Agüero"
-        },
-        "nombreTienda": {
-          "stringValue": "Dulceria- Panadería D'Roca "
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
-        },
-        "descripcion": {
-          "stringValue": "La mejor ensalada fría para compartir en casa!!!"
         }
       },
       "createTime": "2026-09-04T22:35:14.650863Z",
@@ -3132,44 +3132,11 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/mLKvJEsZ8S0UHP8iaKL8",
       "fields": {
-        "lat": {
-          "doubleValue": 23.11
-        },
-        "lng": {
-          "doubleValue": -82.36
-        },
-        "tel": {
-          "stringValue": "53737197"
-        },
-        "correo": {
-          "stringValue": "lianne@bazarcuba.app"
-        },
-        "fecha": {
-          "timestampValue": "2026-04-05T21:36:12.132Z"
-        },
-        "uidVendedor": {
-          "stringValue": "6pQMMYb8LwXdYqEc51yI17JaodO2"
-        },
-        "precio": {
-          "stringValue": "20"
-        },
-        "estado": {
-          "stringValue": "disponible"
-        },
         "nombreTienda": {
           "stringValue": "Shop "
         },
-        "esPrincipal": {
-          "booleanValue": false
-        },
         "provincia": {
           "stringValue": "La Habana"
-        },
-        "moneda": {
-          "stringValue": "USD"
-        },
-        "descripcion": {
-          "stringValue": "Color blanco. Talla S"
         },
         "fotos": {
           "arrayValue": {
@@ -3180,11 +3147,44 @@
             ]
           }
         },
-        "direccion": {
-          "stringValue": ""
+        "correo": {
+          "stringValue": "lianne@bazarcuba.app"
+        },
+        "precio": {
+          "stringValue": "20"
+        },
+        "descripcion": {
+          "stringValue": "Color blanco. Talla S"
+        },
+        "esPrincipal": {
+          "booleanValue": false
+        },
+        "lat": {
+          "doubleValue": 23.11
+        },
+        "estado": {
+          "stringValue": "disponible"
+        },
+        "fecha": {
+          "timestampValue": "2026-04-05T21:36:12.132Z"
+        },
+        "lng": {
+          "doubleValue": -82.36
+        },
+        "uidVendedor": {
+          "stringValue": "6pQMMYb8LwXdYqEc51yI17JaodO2"
         },
         "nombre": {
           "stringValue": "Pantalón de vestir"
+        },
+        "tel": {
+          "stringValue": "53737197"
+        },
+        "direccion": {
+          "stringValue": ""
+        },
+        "moneda": {
+          "stringValue": "USD"
         }
       },
       "createTime": "2026-04-05T21:36:12.849789Z",
@@ -3193,24 +3193,6 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/mhWScwhmDgrks47PfzqS",
       "fields": {
-        "lng": {
-          "doubleValue": -82.36
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
-        },
-        "tel": {
-          "stringValue": "+5354695388"
-        },
-        "correo": {
-          "stringValue": "nuve@bazarcuba.app"
-        },
-        "lat": {
-          "doubleValue": 23.11
-        },
-        "uidVendedor": {
-          "stringValue": "7hHzxWJx2weLrtjEAD9i2EvNOmO2"
-        },
         "fotos": {
           "arrayValue": {
             "values": [
@@ -3223,29 +3205,47 @@
             ]
           }
         },
+        "uidVendedor": {
+          "stringValue": "7hHzxWJx2weLrtjEAD9i2EvNOmO2"
+        },
         "direccion": {
           "stringValue": "Trocha #517 entre Avenida 12 de Agosto y Reloj . "
         },
-        "precio": {
-          "stringValue": "2500"
-        },
-        "estado": {
-          "stringValue": "disponible"
-        },
-        "descripcion": {
-          "stringValue": "*Minikake de 15 CM de diámetro x 12 de Alto \n*Cuatro capaz de biscocho \n* Tres capas de relleno \n* Ideal para 8-10 personas. \n* Decoración para cumpleaños"
-        },
-        "nombreTienda": {
-          "stringValue": "Nuvé Dulcería Premium "
-        },
-        "moneda": {
-          "stringValue": "CUP"
+        "lat": {
+          "doubleValue": 23.11
         },
         "nombre": {
           "stringValue": "Minikake "
         },
+        "moneda": {
+          "stringValue": "CUP"
+        },
+        "nombreTienda": {
+          "stringValue": "Nuvé Dulcería Premium "
+        },
         "fecha": {
           "timestampValue": "2026-10-28T02:45:23.115Z"
+        },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
+        },
+        "descripcion": {
+          "stringValue": "*Minikake de 15 CM de diámetro x 12 de Alto \n*Cuatro capaz de biscocho \n* Tres capas de relleno \n* Ideal para 8-10 personas. \n* Decoración para cumpleaños"
+        },
+        "estado": {
+          "stringValue": "disponible"
+        },
+        "lng": {
+          "doubleValue": -82.36
+        },
+        "tel": {
+          "stringValue": "+5354695388"
+        },
+        "precio": {
+          "stringValue": "2500"
+        },
+        "correo": {
+          "stringValue": "nuve@bazarcuba.app"
         },
         "esPrincipal": {
           "booleanValue": true
@@ -3257,26 +3257,47 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/nFfC1JA73gxyR8BmMET4",
       "fields": {
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
-        },
-        "esPrincipal": {
-          "booleanValue": false
-        },
         "fecha": {
           "timestampValue": "2026-04-04T11:46:18.888Z"
         },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        "descripcion": {
+          "stringValue": ""
         },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
+        "precio": {
+          "stringValue": "4150"
         },
         "nombreTienda": {
           "stringValue": "DE TODO"
         },
-        "descripcion": {
-          "stringValue": ""
+        "esPrincipal": {
+          "booleanValue": false
+        },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
+        },
+        "tel": {
+          "stringValue": "58811896"
+        },
+        "lng": {
+          "doubleValue": -75.832244753837585
+        },
+        "estado": {
+          "stringValue": "disponible"
+        },
+        "nombre": {
+          "stringValue": "ADAPTADOR HDMI a C"
+        },
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
+        },
+        "lat": {
+          "doubleValue": 20.033611457971954
+        },
+        "moneda": {
+          "stringValue": "CUP"
         },
         "fotos": {
           "arrayValue": {
@@ -3299,29 +3320,8 @@
             ]
           }
         },
-        "precio": {
-          "stringValue": "4150"
-        },
-        "estado": {
-          "stringValue": "disponible"
-        },
-        "lat": {
-          "doubleValue": 20.033611457971954
-        },
-        "nombre": {
-          "stringValue": "ADAPTADOR HDMI a C"
-        },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
-        },
-        "tel": {
-          "stringValue": "58811896"
-        },
-        "moneda": {
-          "stringValue": "CUP"
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
         }
       },
       "createTime": "2026-04-04T11:46:19.880202Z",
@@ -3330,14 +3330,53 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/npOVJnzF8HUpQUW1YBnp",
       "fields": {
-        "nombre": {
-          "stringValue": "#2"
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
+        "precio": {
+          "stringValue": "2900"
+        },
+        "nombreTienda": {
+          "stringValue": "DE TODO"
+        },
+        "usaFotosPadre": {
+          "booleanValue": false
         },
         "esPrincipal": {
           "booleanValue": false
         },
+        "estado": {
+          "stringValue": "agotado"
+        },
+        "fecha": {
+          "timestampValue": "2026-04-24T18:25:11.610Z"
+        },
+        "descripcion": {
+          "stringValue": ""
+        },
+        "lng": {
+          "doubleValue": -75.832244753837585
+        },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
+        },
         "productoPadreId": {
           "stringValue": "tG03WoXN3B8BlcrFHD0p"
+        },
+        "tel": {
+          "stringValue": "58811896"
+        },
+        "esVariante": {
+          "booleanValue": true
+        },
+        "lat": {
+          "doubleValue": 20.033611457971954
+        },
+        "moneda": {
+          "stringValue": "CUP"
+        },
+        "nombre": {
+          "stringValue": "#2"
         },
         "fotos": {
           "arrayValue": {
@@ -3348,50 +3387,11 @@
             ]
           }
         },
-        "moneda": {
-          "stringValue": "CUP"
-        },
-        "descripcion": {
-          "stringValue": ""
-        },
-        "esVariante": {
-          "booleanValue": true
-        },
-        "lat": {
-          "doubleValue": 20.033611457971954
-        },
-        "tel": {
-          "stringValue": "58811896"
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
-        },
-        "precio": {
-          "stringValue": "2900"
-        },
-        "estado": {
-          "stringValue": "agotado"
-        },
-        "fecha": {
-          "timestampValue": "2026-04-24T18:25:11.610Z"
-        },
         "direccion": {
           "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
         },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
-        },
         "uidVendedor": {
           "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
-        },
-        "usaFotosPadre": {
-          "booleanValue": false
-        },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
         }
       },
       "createTime": "2026-04-24T18:25:12.907605Z",
@@ -3400,11 +3400,8 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/pTfCmT8Kya73BSM0o7Tk",
       "fields": {
-        "correo": {
-          "stringValue": "manuel@bazarcuba.app"
-        },
-        "esPrincipal": {
-          "booleanValue": false
+        "nombre": {
+          "stringValue": "Donas "
         },
         "fotos": {
           "arrayValue": {
@@ -3415,20 +3412,32 @@
             ]
           }
         },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
+        },
+        "esPrincipal": {
+          "booleanValue": false
+        },
+        "moneda": {
+          "stringValue": "CUP"
+        },
+        "lat": {
+          "doubleValue": 20.038210232675752
+        },
         "descripcion": {
           "stringValue": ""
         },
         "direccion": {
           "stringValue": "Calle C #109 / 6 y 7, Rpto Agüero"
         },
-        "fecha": {
-          "timestampValue": "2026-09-07T21:19:37.293Z"
-        },
         "nombreTienda": {
           "stringValue": "Dulceria- Panadería D'Roca "
         },
-        "estado": {
-          "stringValue": "disponible"
+        "fecha": {
+          "timestampValue": "2026-09-07T21:19:37.293Z"
+        },
+        "correo": {
+          "stringValue": "manuel@bazarcuba.app"
         },
         "precio": {
           "stringValue": "250"
@@ -3436,23 +3445,14 @@
         "lng": {
           "doubleValue": -75.843998193740859
         },
-        "nombre": {
-          "stringValue": "Donas "
-        },
         "tel": {
           "stringValue": "+53 5 6051541"
         },
         "uidVendedor": {
           "stringValue": "qPdHiY2S09TH5sIWZrTIfbYsRyl2"
         },
-        "lat": {
-          "doubleValue": 20.038210232675752
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
-        },
-        "moneda": {
-          "stringValue": "CUP"
+        "estado": {
+          "stringValue": "disponible"
         }
       },
       "createTime": "2026-09-07T21:19:39.832881Z",
@@ -3461,6 +3461,42 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/q112blDYITOKwMjTYjO3",
       "fields": {
+        "fecha": {
+          "timestampValue": "2026-04-07T19:16:09.505Z"
+        },
+        "precio": {
+          "stringValue": ""
+        },
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
+        "esPrincipal": {
+          "booleanValue": true
+        },
+        "descripcion": {
+          "stringValue": ""
+        },
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
+        "tel": {
+          "stringValue": "58811896"
+        },
+        "lng": {
+          "doubleValue": -75.832244753837585
+        },
+        "estado": {
+          "stringValue": "disponible"
+        },
+        "nombre": {
+          "stringValue": "Cajitas de carga"
+        },
+        "lat": {
+          "doubleValue": 20.033611457971954
+        },
+        "nombreTienda": {
+          "stringValue": "DE TODO"
+        },
         "fotos": {
           "arrayValue": {
             "values": [
@@ -3473,50 +3509,14 @@
             ]
           }
         },
-        "nombre": {
-          "stringValue": "Cajitas de carga"
-        },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
-        },
         "moneda": {
           "stringValue": "CUP"
-        },
-        "precio": {
-          "stringValue": ""
-        },
-        "estado": {
-          "stringValue": "disponible"
-        },
-        "lat": {
-          "doubleValue": 20.033611457971954
-        },
-        "fecha": {
-          "timestampValue": "2026-04-07T19:16:09.505Z"
-        },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
-        },
-        "tel": {
-          "stringValue": "58811896"
-        },
-        "descripcion": {
-          "stringValue": ""
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
-        },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
         },
         "provincia": {
           "stringValue": "Santiago de Cuba"
         },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
-        },
-        "esPrincipal": {
-          "booleanValue": true
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
         }
       },
       "createTime": "2026-04-07T19:16:11.226172Z",
@@ -3525,32 +3525,14 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/q1aXw7tqOZwMvWb33UEQ",
       "fields": {
-        "correo": {
-          "stringValue": "manuel@bazarcuba.app"
-        },
-        "uidVendedor": {
-          "stringValue": "qPdHiY2S09TH5sIWZrTIfbYsRyl2"
-        },
-        "fecha": {
-          "timestampValue": "2026-09-03T06:32:25.754Z"
-        },
-        "esVariante": {
-          "booleanValue": true
-        },
-        "nombreTienda": {
-          "stringValue": "Dulceria- Panadería D'Roca "
-        },
         "lat": {
           "doubleValue": 20.038210232675752
         },
+        "correo": {
+          "stringValue": "manuel@bazarcuba.app"
+        },
         "precio": {
           "stringValue": "300"
-        },
-        "estado": {
-          "stringValue": "disponible"
-        },
-        "tel": {
-          "stringValue": "+53 5 6051541"
         },
         "usaFotosPadre": {
           "booleanValue": true
@@ -3558,17 +3540,17 @@
         "esPrincipal": {
           "booleanValue": false
         },
-        "lng": {
-          "doubleValue": -75.843998193740859
-        },
         "provincia": {
           "stringValue": "Santiago de Cuba"
         },
-        "productoPadreId": {
-          "stringValue": "GdPoKEYG6faeBGPCbrtl"
+        "esVariante": {
+          "booleanValue": true
         },
-        "moneda": {
-          "stringValue": "CUP"
+        "estado": {
+          "stringValue": "disponible"
+        },
+        "fecha": {
+          "timestampValue": "2026-09-03T06:32:25.754Z"
         },
         "descripcion": {
           "stringValue": ""
@@ -3576,11 +3558,29 @@
         "direccion": {
           "stringValue": "Calle C #109 / 6 y 7, Rpto Agüero"
         },
+        "moneda": {
+          "stringValue": "CUP"
+        },
+        "productoPadreId": {
+          "stringValue": "GdPoKEYG6faeBGPCbrtl"
+        },
         "nombre": {
           "stringValue": "Pizza cubana"
         },
         "fotos": {
           "arrayValue": {}
+        },
+        "uidVendedor": {
+          "stringValue": "qPdHiY2S09TH5sIWZrTIfbYsRyl2"
+        },
+        "lng": {
+          "doubleValue": -75.843998193740859
+        },
+        "nombreTienda": {
+          "stringValue": "Dulceria- Panadería D'Roca "
+        },
+        "tel": {
+          "stringValue": "+53 5 6051541"
         }
       },
       "createTime": "2026-09-03T06:32:27.743833Z",
@@ -3589,35 +3589,35 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/qG7uls1WYlIkkcagf3rL",
       "fields": {
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
-        },
         "uidVendedor": {
           "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
-        },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
-        },
-        "fecha": {
-          "timestampValue": "2026-04-15T02:14:22.246Z"
-        },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
         },
         "direccion": {
           "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
         },
-        "estado": {
-          "stringValue": "disponible"
+        "lng": {
+          "doubleValue": -75.832244753837585
         },
-        "precio": {
-          "stringValue": "850"
+        "fecha": {
+          "timestampValue": "2026-04-15T02:14:22.246Z"
+        },
+        "tel": {
+          "stringValue": "58811896"
+        },
+        "moneda": {
+          "stringValue": "CUP"
+        },
+        "nombreTienda": {
+          "stringValue": "DE TODO"
+        },
+        "nombre": {
+          "stringValue": "Blusitas media luna"
         },
         "descripcion": {
           "stringValue": "Confeccionadas"
         },
-        "moneda": {
-          "stringValue": "CUP"
+        "estado": {
+          "stringValue": "disponible"
         },
         "lat": {
           "doubleValue": 20.033611457971954
@@ -3631,17 +3631,17 @@
             ]
           }
         },
-        "tel": {
-          "stringValue": "58811896"
+        "precio": {
+          "stringValue": "850"
         },
-        "nombre": {
-          "stringValue": "Blusitas media luna"
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
         },
         "esPrincipal": {
           "booleanValue": true
+        },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
         }
       },
       "createTime": "2026-04-15T02:14:26.426454Z",
@@ -3650,41 +3650,29 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/r3txhZDQBqqZKNybm3Cd",
       "fields": {
-        "moneda": {
-          "stringValue": "CUP"
-        },
-        "nombre": {
-          "stringValue": "Sandalias"
-        },
-        "esPrincipal": {
-          "booleanValue": true
-        },
-        "descripcion": {
-          "stringValue": ""
+        "fecha": {
+          "timestampValue": "2026-06-27T05:13:19.077Z"
         },
         "estado": {
           "stringValue": "disponible"
         },
-        "precio": {
-          "stringValue": "4500"
-        },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
-        },
-        "fecha": {
-          "timestampValue": "2026-06-27T05:13:19.077Z"
-        },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        "esPrincipal": {
+          "booleanValue": true
         },
         "tel": {
           "stringValue": "58811896"
+        },
+        "descripcion": {
+          "stringValue": ""
         },
         "lng": {
           "doubleValue": -75.832244753837585
         },
         "provincia": {
           "stringValue": "Santiago de Cuba"
+        },
+        "precio": {
+          "stringValue": "4500"
         },
         "correo": {
           "stringValue": "norges@bazarcuba.app"
@@ -3701,6 +3689,18 @@
         "lat": {
           "doubleValue": 20.033611457971954
         },
+        "nombre": {
+          "stringValue": "Sandalias"
+        },
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
+        "nombreTienda": {
+          "stringValue": "DE TODO"
+        },
+        "moneda": {
+          "stringValue": "CUP"
+        },
         "uidVendedor": {
           "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
         }
@@ -3711,8 +3711,17 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/tG03WoXN3B8BlcrFHD0p",
       "fields": {
-        "nombre": {
-          "stringValue": "Audífonos Bluetooth"
+        "precio": {
+          "stringValue": "3300"
+        },
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
+        },
+        "descripcion": {
+          "stringValue": "Una increible duración de 24h de produccion contínua"
         },
         "lng": {
           "doubleValue": -75.832244753837585
@@ -3723,23 +3732,26 @@
         "esPrincipal": {
           "booleanValue": true
         },
-        "lat": {
-          "doubleValue": 20.033611457971954
-        },
-        "moneda": {
-          "stringValue": "CUP"
+        "estado": {
+          "stringValue": "agotado"
         },
         "fecha": {
           "timestampValue": "2026-04-05T19:14:06.743Z"
         },
-        "descripcion": {
-          "stringValue": "Una increible duración de 24h de produccion contínua"
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
         },
-        "precio": {
-          "stringValue": "3300"
+        "moneda": {
+          "stringValue": "CUP"
         },
-        "estado": {
-          "stringValue": "agotado"
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
+        "nombre": {
+          "stringValue": "Audífonos Bluetooth"
+        },
+        "lat": {
+          "doubleValue": 20.033611457971954
         },
         "fotos": {
           "arrayValue": {
@@ -3756,20 +3768,8 @@
             ]
           }
         },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
-        },
         "nombreTienda": {
           "stringValue": "DE TODO"
-        },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
-        },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
-        },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
         }
       },
       "createTime": "2026-04-05T19:14:08.699045Z",
@@ -3778,23 +3778,44 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/up9z0w3OLt5SaR0mSted",
       "fields": {
-        "correo": {
-          "stringValue": "manuel@bazarcuba.app"
+        "esPrincipal": {
+          "booleanValue": false
         },
-        "descripcion": {
-          "stringValue": "Cuñas de Dulces como un buen postre!!"
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
         },
         "fecha": {
           "timestampValue": "2026-09-04T22:36:31.335Z"
         },
-        "esPrincipal": {
-          "booleanValue": false
+        "tel": {
+          "stringValue": "+53 5 6051541"
         },
-        "lat": {
-          "doubleValue": 20.038210232675752
+        "precio": {
+          "stringValue": "650"
+        },
+        "correo": {
+          "stringValue": "manuel@bazarcuba.app"
+        },
+        "nombreTienda": {
+          "stringValue": "Dulceria- Panadería D'Roca "
         },
         "lng": {
           "doubleValue": -75.843998193740859
+        },
+        "estado": {
+          "stringValue": "disponible"
+        },
+        "descripcion": {
+          "stringValue": "Cuñas de Dulces como un buen postre!!"
+        },
+        "nombre": {
+          "stringValue": "CUÑAS GRANDES "
+        },
+        "moneda": {
+          "stringValue": "CUP"
+        },
+        "direccion": {
+          "stringValue": "Calle C #109 / 6 y 7, Rpto Agüero"
         },
         "fotos": {
           "arrayValue": {
@@ -3808,29 +3829,8 @@
         "uidVendedor": {
           "stringValue": "qPdHiY2S09TH5sIWZrTIfbYsRyl2"
         },
-        "tel": {
-          "stringValue": "+53 5 6051541"
-        },
-        "estado": {
-          "stringValue": "disponible"
-        },
-        "precio": {
-          "stringValue": "650"
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
-        },
-        "nombre": {
-          "stringValue": "CUÑAS GRANDES "
-        },
-        "direccion": {
-          "stringValue": "Calle C #109 / 6 y 7, Rpto Agüero"
-        },
-        "moneda": {
-          "stringValue": "CUP"
-        },
-        "nombreTienda": {
-          "stringValue": "Dulceria- Panadería D'Roca "
+        "lat": {
+          "doubleValue": 20.038210232675752
         }
       },
       "createTime": "2026-09-04T22:36:33.973740Z",
@@ -3839,27 +3839,6 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/vUEUzX5CGMwENwjV7ghX",
       "fields": {
-        "fecha": {
-          "timestampValue": "2026-07-15T01:34:16.908Z"
-        },
-        "nombre": {
-          "stringValue": "Zandalias"
-        },
-        "moneda": {
-          "stringValue": "CUP"
-        },
-        "nombreTienda": {
-          "stringValue": "DE TODO"
-        },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
-        },
-        "precio": {
-          "stringValue": "N/A"
-        },
-        "estado": {
-          "stringValue": "disponible"
-        },
         "fotos": {
           "arrayValue": {
             "values": [
@@ -3890,29 +3869,50 @@
             ]
           }
         },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
-        },
-        "tel": {
-          "stringValue": "58811896"
+        "nombre": {
+          "stringValue": "Zandalias"
         },
         "esPrincipal": {
           "booleanValue": false
         },
+        "moneda": {
+          "stringValue": "CUP"
+        },
+        "descripcion": {
+          "stringValue": ""
+        },
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
         "lat": {
           "doubleValue": 20.033611457971954
+        },
+        "fecha": {
+          "timestampValue": "2026-07-15T01:34:16.908Z"
+        },
+        "tel": {
+          "stringValue": "58811896"
+        },
+        "nombreTienda": {
+          "stringValue": "DE TODO"
+        },
+        "lng": {
+          "doubleValue": -75.832244753837585
+        },
+        "precio": {
+          "stringValue": "N/A"
         },
         "correo": {
           "stringValue": "norges@bazarcuba.app"
         },
+        "estado": {
+          "stringValue": "disponible"
+        },
         "provincia": {
           "stringValue": "Santiago de Cuba"
         },
-        "descripcion": {
-          "stringValue": ""
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
         }
       },
       "createTime": "2026-07-15T01:34:17.115886Z",
@@ -3921,6 +3921,9 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/w1WrzHaaYpXcCrRwYfpi",
       "fields": {
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
+        },
         "fotos": {
           "arrayValue": {
             "values": [
@@ -3930,59 +3933,56 @@
             ]
           }
         },
-        "precio": {
-          "stringValue": "900"
+        "usaFotosPadre": {
+          "booleanValue": false
         },
         "estado": {
           "stringValue": "agotado"
         },
-        "nombre": {
-          "stringValue": "C a C"
-        },
-        "usaFotosPadre": {
-          "booleanValue": false
-        },
-        "moneda": {
-          "stringValue": "CUP"
-        },
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
-        },
         "provincia": {
           "stringValue": "Santiago de Cuba"
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
-        },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
-        },
-        "tel": {
-          "stringValue": "58811896"
-        },
-        "esVariante": {
-          "booleanValue": true
         },
         "lat": {
           "doubleValue": 20.033611457971954
         },
-        "productoPadreId": {
-          "stringValue": "SZ2y8iTes4eS0mzop2rl"
+        "precio": {
+          "stringValue": "900"
         },
-        "fecha": {
-          "timestampValue": "2026-04-16T17:25:12.933Z"
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
         },
-        "esPrincipal": {
-          "booleanValue": false
-        },
-        "descripcion": {
-          "stringValue": ""
+        "esVariante": {
+          "booleanValue": true
         },
         "direccion": {
           "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
         },
+        "fecha": {
+          "timestampValue": "2026-04-16T17:25:12.933Z"
+        },
         "nombreTienda": {
           "stringValue": "DE TODO"
+        },
+        "tel": {
+          "stringValue": "58811896"
+        },
+        "descripcion": {
+          "stringValue": ""
+        },
+        "productoPadreId": {
+          "stringValue": "SZ2y8iTes4eS0mzop2rl"
+        },
+        "lng": {
+          "doubleValue": -75.832244753837585
+        },
+        "nombre": {
+          "stringValue": "C a C"
+        },
+        "esPrincipal": {
+          "booleanValue": false
+        },
+        "moneda": {
+          "stringValue": "CUP"
         }
       },
       "createTime": "2026-04-16T17:25:13.312859Z",
@@ -3991,26 +3991,20 @@
     {
       "name": "projects/bazarcuba/databases/(default)/documents/tiendas/wX9eo7DHB2fROvyXT8F6",
       "fields": {
-        "uidVendedor": {
-          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
+        "esPrincipal": {
+          "booleanValue": false
         },
-        "fotos": {
-          "arrayValue": {
-            "values": [
-              {
-                "stringValue": "https://res.cloudinary.com/dmeczxbyh/image/upload/v1783608930/begtoam8dnsv4dn0jxbf.jpg"
-              }
-            ]
-          }
+        "lat": {
+          "doubleValue": 20.033611457971954
+        },
+        "direccion": {
+          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
+        },
+        "moneda": {
+          "stringValue": "CUP"
         },
         "esVariante": {
           "booleanValue": true
-        },
-        "correo": {
-          "stringValue": "norges@bazarcuba.app"
-        },
-        "productoPadreId": {
-          "stringValue": "09nweaZ1edxYnNqTAOPe"
         },
         "nombreTienda": {
           "stringValue": "DE TODO"
@@ -4021,38 +4015,44 @@
         "nombre": {
           "stringValue": "32 GB"
         },
-        "usaFotosPadre": {
-          "booleanValue": false
-        },
-        "direccion": {
-          "stringValue": "Carretera de Bacardí #5A / Crombet y Hatuey, reparto San Pedrito "
-        },
-        "fecha": {
-          "timestampValue": "2026-04-23T01:04:25.805Z"
-        },
-        "moneda": {
-          "stringValue": "CUP"
-        },
-        "provincia": {
-          "stringValue": "Santiago de Cuba"
-        },
-        "lat": {
-          "doubleValue": 20.033611457971954
-        },
-        "tel": {
-          "stringValue": "58811896"
-        },
-        "esPrincipal": {
-          "booleanValue": false
-        },
-        "lng": {
-          "doubleValue": -75.832244753837585
+        "fotos": {
+          "arrayValue": {
+            "values": [
+              {
+                "stringValue": "https://res.cloudinary.com/dmeczxbyh/image/upload/v1783608930/begtoam8dnsv4dn0jxbf.jpg"
+              }
+            ]
+          }
         },
         "estado": {
           "stringValue": "disponible"
         },
+        "provincia": {
+          "stringValue": "Santiago de Cuba"
+        },
+        "productoPadreId": {
+          "stringValue": "09nweaZ1edxYnNqTAOPe"
+        },
+        "uidVendedor": {
+          "stringValue": "5M5kT57Pw3OCgRcwL1APkJKd3op2"
+        },
+        "correo": {
+          "stringValue": "norges@bazarcuba.app"
+        },
         "precio": {
           "stringValue": "3600"
+        },
+        "lng": {
+          "doubleValue": -75.832244753837585
+        },
+        "usaFotosPadre": {
+          "booleanValue": false
+        },
+        "tel": {
+          "stringValue": "58811896"
+        },
+        "fecha": {
+          "timestampValue": "2026-04-23T01:04:25.805Z"
         }
       },
       "createTime": "2026-04-23T01:04:29.306086Z",
